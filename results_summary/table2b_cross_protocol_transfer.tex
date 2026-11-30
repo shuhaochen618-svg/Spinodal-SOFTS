@@ -1,0 +1,30 @@
+\begin{table}[!htbp]
+\centering
+\caption{Cross-protocol and cross-polarity transfer between fast-charging ($\mathrm{MATR}$, 81 two-step protocols) and 4-stage dynamic discharge ($\mathrm{HUST}$, 77 protocols) across 5 folds $\times$ 5 seeds $\{42, 2024, 2025, 2026, 777\}$. Few-shot adaptation strictly caps target-domain labeled cells at $10$ cells ($5\;\textsf{Inner-Train} / 2\;\textsf{Val-Select} / 3\;\textsf{Val-Calib}$), evaluating on all remaining disjoint target cells. Significance markers follow Table~\ref{tab:main_benchmarks}.}
+\label{tab:cross_transfer}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllcccccr}
+\toprule
+Transfer Direction & Protocol Budget & Model & Target Cells / Win. & RMSE $\pm$ SD (\%) $\downarrow$ & MAE (\%) $\downarrow$ & $\mathrm{PICP}_{95}$ (\%) & $\mathrm{MPIW}_{95}$ (\%) & $\Delta\mathrm{RMSE}$ vs.\ Few-Shot Ours [95\% CI] \\
+\midrule
+$\mathrm{MATR}\to\mathrm{HUST}$ & Zero-Shot (0 Target Cells) & Vanilla SOFTS (Zero-Shot) & 77 / 11,512 & 7.148 $\pm$ 0.145 & 6.164 & 39.10 & 9.65 & $-2.517\;[-3.072,-1.968]^{***}$ \\
+ & Zero-Shot (0 Target Cells) & Spinodal-SOFTS (Zero-Shot) & 77 / 11,512 & 11.831 $\pm$ 0.821 & 9.992 & 26.00 & 10.05 & $-7.200\;[-8.136,-6.258]^{***}$ \\
+ & Few-Shot (10 Target Cells Only: 5Tr/2Val/3Cal) & LightGBM + JA-CP & 77 / 11,512 & 5.752 $\pm$ 0.021 & 4.286 & 84.61 & 20.05 & $-1.121\;[-1.754,-0.482]^{***}$ \\
+ & Few-Shot (Pretrain + 10 Cells: 5Tr/2Val/3Cal) & TimeMixer + JA-CP & 77 / 11,512 & \underline{5.463 $\pm$ 0.205} & 4.116 & 86.21 & 23.37 & $-0.832\;[-1.429,-0.205]^{**}$ \\
+ & Few-Shot (Pretrain + 10 Cells: 5Tr/2Val/3Cal) & Vanilla SOFTS + JA-CP & 77 / 11,512 & 6.143 $\pm$ 0.204 & 4.741 & 89.95 & 27.03 & $-1.512\;[-2.152,-0.858]^{***}$ \\
+ & Few-Shot (Pretrain + 10 Cells: 5Tr/2Val/3Cal) & TimeKAN + JA-CP & 77 / 11,512 & 6.120 $\pm$ 0.147 & 4.720 & 88.90 & 26.35 & $-1.490\;[-2.152,-0.808]^{***}$ \\
+ & Few-Shot (Pretrain + 10 Cells: 5Tr/2Val/3Cal) & Spinodal-SOFTS ($\mathcal{H}_{\mathrm{inv}}$) & 77 / 11,512 & 6.063 $\pm$ 0.684 & 4.556 & 88.25 & 20.31 & $-1.432\;[-2.095,-0.755]^{***}$ \\
+ & Few-Shot (Pretrain + 10 Cells: 5Tr/2Val/3Cal) & \textbf{Spinodal-SOFTS (Ours)} & 77 / 11,512 & \textbf{4.631 $\pm$ 0.452} & 3.508 & 93.87 & 19.18 & Ref. \\
+\midrule
+$\mathrm{HUST}\to\mathrm{MATR}$ & Zero-Shot (0 Target Cells) & Vanilla SOFTS (Zero-Shot) & 169 / 15,810 & 10.520 $\pm$ 0.395 & 9.123 & 29.74 & 11.24 & $-6.081\;[-6.546,-5.622]^{***}$ \\
+ & Zero-Shot (0 Target Cells) & Spinodal-SOFTS (Zero-Shot) & 169 / 15,810 & 8.156 $\pm$ 0.322 & 6.374 & 43.14 & 9.23 & $-3.717\;[-4.129,-3.318]^{***}$ \\
+ & Few-Shot (10 Target Cells Only: 5Tr/2Val/3Cal) & LightGBM + JA-CP & 169 / 15,810 & 5.000 $\pm$ 0.027 & 3.781 & 95.33 & 27.37 & $-0.561\;[-0.892,-0.236]^{***}$ \\
+ & Few-Shot (Pretrain + 10 Cells: 5Tr/2Val/3Cal) & TimeMixer + JA-CP & 169 / 15,810 & \textbf{4.126 $\pm$ 0.308} & 2.927 & 96.44 & 22.37 & $+0.313\;[-0.227,+0.790]$ \\
+ & Few-Shot (Pretrain + 10 Cells: 5Tr/2Val/3Cal) & Vanilla SOFTS + JA-CP & 169 / 15,810 & 4.583 $\pm$ 0.239 & 3.379 & 96.27 & 26.62 & $-0.144\;[-0.392,+0.101]$ \\
+ & Few-Shot (Pretrain + 10 Cells: 5Tr/2Val/3Cal) & TimeKAN + JA-CP & 169 / 15,810 & 4.828 $\pm$ 0.304 & 3.595 & 95.93 & 25.19 & $-0.389\;[-0.821,+0.016]$ \\
+ & Few-Shot (Pretrain + 10 Cells: 5Tr/2Val/3Cal) & Spinodal-SOFTS ($\mathcal{H}_{\mathrm{inv}}$) & 169 / 15,810 & 6.699 $\pm$ 0.252 & 5.044 & 95.80 & 33.29 & $-2.260\;[-2.523,-1.995]^{***}$ \\
+ & Few-Shot (Pretrain + 10 Cells: 5Tr/2Val/3Cal) & \textbf{Spinodal-SOFTS (Ours)} & 169 / 15,810 & \underline{4.439 $\pm$ 0.130} & 3.377 & 96.91 & 24.51 & Ref. \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

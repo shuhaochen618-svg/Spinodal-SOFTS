@@ -1,0 +1,6 @@
+cohort,chemistry_nominal,protocol_regime,median_dt,n_certified_cells,n_windows_035ah,raw_rows_scanned,cache_size_mb,soh_min_pct,soh_median_pct,soh_max_pct,knee_windows_lt85pct,valid_step_jumps,external_ir_pairs,thermal_mask_ratio,r2_dq_leakage_check,mined_k_basis_5fold
+MATR,LiFePO4/Graphite (1.1 Ah),Fast-Charge (81 Two-Step 3.6C-8C Protocols),5.0 s,169,15810,15713577,51.469,62.1,94.28,99.84,3157,9295,11160,1.0,0.0,10-10-10-9-9
+HUST,LiFePO4/Graphite (1.1 Ah),4-Stage Dynamic Discharge (77 Protocols),5.0 s,77,11512,7103897,25.53,81.08,101.28,113.37,1488,7997,0,0.0,0.0,6-6-6-6-6
+SNL,LiFePO4/Graphite (1.1 Ah),Multi-Temp (15/25/35C) Coarse Telemetry (RPT Masked),120.0 s,18,3471,259913,8.446,73.3,87.17,97.9,1223,0,0,0.9392,0.0,3-3-3-3-3
+NAION,Commercial Na-ion (1.0 Ah),Cross-Chemistry Multi-Rate Cycling,1.0-5.0 s,34,3101,3640497,6.606,70.37,83.5,98.08,2025,0,0,0.0,0.0,3-3-3-3-3
+EXT_TUM_EV_LFP,Tesla Model 3 CATL LFP Pack (106s),"Real-Vehicle Controlled Charging (6 Feather Sessions, Zero-Shot DVA)",0.2-10.0 s,6,636,40266,34.488,0.0,0.0,0.0,0,0,0,1.0,0.0,Zero-Shot

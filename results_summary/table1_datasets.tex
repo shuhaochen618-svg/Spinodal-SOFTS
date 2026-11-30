@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\caption{Summary of the four cell-disjoint aging cohorts ($N = 298$ cells, $33{,}894$ fixed-span $\Delta Q_{\mathrm{win}} = 0.35\,\mathrm{Ah}$ operational snippets) and the external vehicle-level charging dataset ($\textsf{08\_TUM\_EV\_DVA}$, $1$ Tesla Model~3 $106\mathrm{s}$ pack across $6$ sessions). All SOH labels use nominal capacity as denominator ($\mathrm{SOH} = 100\,Q/Q_{\mathrm{nom}}$, so fresh $\mathrm{HUST}$ cells can exceed $100\%$); $\mathrm{SNL\text{-}LFP}$ uses periodic $0.5\mathrm{C}$ RPTs solely for reference SOH labels ($0$ RPT frames enter model inputs). Fixed-span truncation enforces $\mathrm{Var}(\Delta Q_{\mathrm{win}}) = 0$. Detailed per-fold splits, slicing rules, and frame/duration statistics are provided in Supplementary Table~S1.}
+\label{tab:datasets}
+\scriptsize
+\setlength{\tabcolsep}{3.6pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllrrcrrlc}
+\toprule
+Cohort & Chemistry ($Q_{\mathrm{nom}}$) & Cycling Regime & Median $\Delta t$ & Cells & Windows & SOH Range [p50] (\%) & Low-SOH ($<85\%$) & Step / DCIR Pairs & Selected $K^{*}$ \\
+\midrule
+MATR & $\mathrm{LiFePO}_4$/Graphite ($1.1\,\mathrm{Ah}$) & Fast-Charge (81 Two-Step 3.6--8C, $30\,^{\circ}\mathrm{C}$) & 5.0\,s & 169 & 15,810 & 62.1--99.8 [94.3] & 3,157 & 9,295 / 11,160 & 10,10,10,9,9 \\
+HUST & $\mathrm{LiFePO}_4$/Graphite ($1.1\,\mathrm{Ah}$) & 4-Stage Discharge (77 Protocols, $30\,^{\circ}\mathrm{C}$) & 5.0\,s & 77 & 11,512 & 81.1--113.4 [101.3] & 1,488 & 7,997 / 0 & 6,6,6,6,6 \\
+SNL-LFP & $\mathrm{LiFePO}_4$/Graphite ($1.1\,\mathrm{Ah}$) & Multi-Temp.\ ($15/25/35\,^{\circ}\mathrm{C}$, RPT Masked) & 120.0\,s & 18 & 3,471 & 73.3--97.9 [87.2] & 1,223 & 0 / 0 & 3,3,3,3,3 \\
+Na-ion & Commercial Na-ion ($1.0\,\mathrm{Ah}$)$^{\mathrm{a}}$ & Multi-Rate Cycling (Sloping Voltage) & 1.0--5.0\,s & 34 & 3,101 & 70.4--98.1 [83.5] & 2,025 & 0 / 0 & 3,3,3,3,3 \\
+\midrule
+\textbf{Primary Total} & 4 Cell-Disjoint Cohorts & Fast-Chg.\ / Dyn.-Dis.\ / Coarse / Sloping & 1--120\,s & \textbf{298} & \textbf{33,894} & 62.1--113.4 & \textbf{7,893} & 17,292 / 11,160 & 3--10 \\
+\midrule
+TUM-EV$^{\mathrm{b}}$ & CATL $\mathrm{LiFePO}_4$ Pack ($106\mathrm{s}$, $161\,\mathrm{Ah}$) & Vehicle AC Charging (5 Active + 1 C/57 Ref.) & 0.2--10\,s & 1 pack (6 sess.) & 636$^{\mathrm{c}}$ & Unlabeled (Morphology) & -- & -- & Frozen MATR \\
+\bottomrule
+\multicolumn{10}{l}{\footnotesize $^{\mathrm{a}}$BatteryLife metadata lists Na-ion electrode materials as unknown~\cite{tan2025batterylife}; this cohort serves as a sloping-voltage control.} \\
+\multicolumn{10}{l}{\footnotesize $^{\mathrm{b}}$Independent vehicle dataset~\cite{bilfinger2026tum,bilfinger2026mediatum}; pack charge is scaled by $161/1.1$ to match $[62.0, 113.23]\,\mathrm{Ah}$ ($\Delta Q = 51.23\,\mathrm{Ah}$). $^{\mathrm{c}}$$6\text{ sessions} \times 106\text{ series cells}$.}
+\end{tabular}%
+}
+\end{table}

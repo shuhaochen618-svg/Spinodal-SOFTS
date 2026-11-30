@@ -1,0 +1,270 @@
+stress_family,cohort,condition,condition_numeric,model,model_key,n_windows,rmse_pct,rmse_seed_std,delta_vs_clean_rmse_pct,mae_pct,picp95_pct,mpiw95_pct
+Voltage_Drift_mV,MATR,-20 mV,-20.0,LightGBM + JA-CP,lightgbm,15810,4.7599,0.0168,2.9307,3.321,74.27,9.3564
+Voltage_Drift_mV,MATR,-20 mV,-20.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,4.6453,0.0547,2.685,3.7683,67.84,9.3202
+Voltage_Drift_mV,MATR,-20 mV,-20.0,TimeKAN + JA-CP,timekan,15810,4.5408,0.0592,2.7131,3.7727,63.95,8.7985
+Voltage_Drift_mV,MATR,-20 mV,-20.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,1.8462,0.0118,0.0,1.2832,97.17,10.396
+Voltage_Drift_mV,MATR,-20 mV,-20.0,Spinodal-SOFTS (Ours),spinodal_full,15810,3.1602,0.0547,1.3443,2.3941,84.23,9.2265
+Voltage_Drift_mV,MATR,-15 mV,-15.0,LightGBM + JA-CP,lightgbm,15810,4.0662,0.0244,2.237,2.7868,80.42,9.3564
+Voltage_Drift_mV,MATR,-15 mV,-15.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,3.9104,0.053,1.9501,3.0989,76.18,9.3202
+Voltage_Drift_mV,MATR,-15 mV,-15.0,TimeKAN + JA-CP,timekan,15810,3.7789,0.0457,1.9511,3.0559,74.14,8.7985
+Voltage_Drift_mV,MATR,-15 mV,-15.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,1.8462,0.0118,0.0,1.2832,97.17,10.396
+Voltage_Drift_mV,MATR,-15 mV,-15.0,Spinodal-SOFTS (Ours),spinodal_full,15810,2.7724,0.0464,0.9565,2.0643,88.53,9.2265
+Voltage_Drift_mV,MATR,-10 mV,-10.0,LightGBM + JA-CP,lightgbm,15810,3.4283,0.0214,1.5991,2.2811,86.39,9.3564
+Voltage_Drift_mV,MATR,-10 mV,-10.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,3.152,0.0538,1.1917,2.41,84.71,9.3202
+Voltage_Drift_mV,MATR,-10 mV,-10.0,TimeKAN + JA-CP,timekan,15810,3.0053,0.0342,1.1776,2.3346,84.29,8.7985
+Voltage_Drift_mV,MATR,-10 mV,-10.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,1.8462,0.0118,0.0,1.2832,97.17,10.396
+Voltage_Drift_mV,MATR,-10 mV,-10.0,Spinodal-SOFTS (Ours),spinodal_full,15810,2.392,0.0411,0.5762,1.7468,92.5,9.2265
+Voltage_Drift_mV,MATR,-5 mV,-5.0,LightGBM + JA-CP,lightgbm,15810,2.6026,0.0172,0.7734,1.7629,91.82,9.3564
+Voltage_Drift_mV,MATR,-5 mV,-5.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,2.4319,0.0489,0.4716,1.769,91.85,9.3202
+Voltage_Drift_mV,MATR,-5 mV,-5.0,TimeKAN + JA-CP,timekan,15810,2.283,0.0276,0.4553,1.6889,91.67,8.7985
+Voltage_Drift_mV,MATR,-5 mV,-5.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,1.8462,0.0118,0.0,1.2832,97.17,10.396
+Voltage_Drift_mV,MATR,-5 mV,-5.0,Spinodal-SOFTS (Ours),spinodal_full,15810,2.0537,0.0364,0.2379,1.478,95.3,9.2265
+Voltage_Drift_mV,MATR,+0 mV,0.0,LightGBM + JA-CP,lightgbm,15810,1.8292,0.0034,0.0,1.3505,97.05,9.3564
+Voltage_Drift_mV,MATR,+0 mV,0.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,1.9603,0.0253,0.0,1.3991,96.08,9.3202
+Voltage_Drift_mV,MATR,+0 mV,0.0,TimeKAN + JA-CP,timekan,15810,1.8277,0.0199,0.0,1.3565,96.6,8.7985
+Voltage_Drift_mV,MATR,+0 mV,0.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,1.8462,0.0118,0.0,1.2832,97.17,10.396
+Voltage_Drift_mV,MATR,+0 mV,0.0,Spinodal-SOFTS (Ours),spinodal_full,15810,1.8158,0.0308,0.0,1.3093,96.94,9.2265
+Voltage_Drift_mV,MATR,+5 mV,5.0,LightGBM + JA-CP,lightgbm,15810,2.4287,0.0094,0.5995,1.7361,94.68,9.3564
+Voltage_Drift_mV,MATR,+5 mV,5.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,2.1236,0.0489,0.1634,1.6298,95.82,9.3202
+Voltage_Drift_mV,MATR,+5 mV,5.0,TimeKAN + JA-CP,timekan,15810,2.0108,0.0374,0.1831,1.5809,95.6,8.7985
+Voltage_Drift_mV,MATR,+5 mV,5.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,1.8462,0.0118,0.0,1.2832,97.17,10.396
+Voltage_Drift_mV,MATR,+5 mV,5.0,Spinodal-SOFTS (Ours),spinodal_full,15810,1.7538,0.0301,-0.0621,1.3009,97.69,9.2265
+Voltage_Drift_mV,MATR,+10 mV,10.0,LightGBM + JA-CP,lightgbm,15810,2.9867,0.0131,1.1575,2.3429,90.04,9.3564
+Voltage_Drift_mV,MATR,+10 mV,10.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,2.9437,0.0741,0.9834,2.4048,86.09,9.3202
+Voltage_Drift_mV,MATR,+10 mV,10.0,TimeKAN + JA-CP,timekan,15810,2.7993,0.0816,0.9716,2.299,86.12,8.7985
+Voltage_Drift_mV,MATR,+10 mV,10.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,1.8462,0.0118,0.0,1.2832,97.17,10.396
+Voltage_Drift_mV,MATR,+10 mV,10.0,Spinodal-SOFTS (Ours),spinodal_full,15810,1.9083,0.0398,0.0924,1.4685,97.14,9.2265
+Voltage_Drift_mV,MATR,+15 mV,15.0,LightGBM + JA-CP,lightgbm,15810,3.8265,0.0158,1.9974,3.1578,78.67,9.3564
+Voltage_Drift_mV,MATR,+15 mV,15.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,4.0878,0.0721,2.1276,3.4852,71.65,9.3202
+Voltage_Drift_mV,MATR,+15 mV,15.0,TimeKAN + JA-CP,timekan,15810,3.8646,0.1196,2.0369,3.2877,71.15,8.7985
+Voltage_Drift_mV,MATR,+15 mV,15.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,1.8462,0.0118,0.0,1.2832,97.17,10.396
+Voltage_Drift_mV,MATR,+15 mV,15.0,Spinodal-SOFTS (Ours),spinodal_full,15810,2.2475,0.0505,0.4317,1.7852,95.08,9.2265
+Voltage_Drift_mV,MATR,+20 mV,20.0,LightGBM + JA-CP,lightgbm,15810,4.7673,0.018,2.9381,4.0522,65.64,9.3564
+Voltage_Drift_mV,MATR,+20 mV,20.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,5.3443,0.0617,3.384,4.6963,53.9,9.3202
+Voltage_Drift_mV,MATR,+20 mV,20.0,TimeKAN + JA-CP,timekan,15810,5.0227,0.1501,3.1949,4.3947,52.56,8.7985
+Voltage_Drift_mV,MATR,+20 mV,20.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,1.8462,0.0118,0.0,1.2832,97.17,10.396
+Voltage_Drift_mV,MATR,+20 mV,20.0,Spinodal-SOFTS (Ours),spinodal_full,15810,2.7078,0.0584,0.8919,2.2111,90.73,9.2265
+Coarse_Sampling_dt,MATR,5s (Native),5.0,LightGBM + JA-CP,lightgbm,15810,1.8292,0.0034,0.0,1.3505,97.05,9.3564
+Coarse_Sampling_dt,MATR,5s (Native),5.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,1.9603,0.0253,0.0,1.3991,96.08,9.3202
+Coarse_Sampling_dt,MATR,5s (Native),5.0,TimeKAN + JA-CP,timekan,15810,1.8277,0.0199,0.0,1.3565,96.6,8.7985
+Coarse_Sampling_dt,MATR,5s (Native),5.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,1.8462,0.0118,0.0,1.2832,97.17,10.396
+Coarse_Sampling_dt,MATR,5s (Native),5.0,Spinodal-SOFTS (Ours),spinodal_full,15810,1.8158,0.0308,0.0,1.3093,96.94,9.2265
+Coarse_Sampling_dt,MATR,15s (3x Raw Decim.),15.0,LightGBM + JA-CP,lightgbm,15810,2.4301,0.0136,0.6009,1.857,93.25,9.6139
+Coarse_Sampling_dt,MATR,15s (3x Raw Decim.),15.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,4.4252,0.3193,2.4649,3.7327,70.02,9.6041
+Coarse_Sampling_dt,MATR,15s (3x Raw Decim.),15.0,TimeKAN + JA-CP,timekan,15810,3.1905,0.1572,1.3628,2.6608,83.71,9.2459
+Coarse_Sampling_dt,MATR,15s (3x Raw Decim.),15.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,6.4425,0.4455,4.5962,5.3623,56.77,11.0627
+Coarse_Sampling_dt,MATR,15s (3x Raw Decim.),15.0,Spinodal-SOFTS (Ours),spinodal_full,15810,3.7962,0.2117,1.9804,3.0533,78.35,9.5209
+Coarse_Sampling_dt,MATR,30s (6x Raw Decim.),30.0,LightGBM + JA-CP,lightgbm,15810,2.5307,0.0208,0.7015,1.9684,93.29,9.8714
+Coarse_Sampling_dt,MATR,30s (6x Raw Decim.),30.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,5.6097,0.8442,3.6494,4.7987,54.98,9.8796
+Coarse_Sampling_dt,MATR,30s (6x Raw Decim.),30.0,TimeKAN + JA-CP,timekan,15810,3.6193,0.1677,1.7916,3.0422,79.76,9.6791
+Coarse_Sampling_dt,MATR,30s (6x Raw Decim.),30.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,9.4942,0.6554,7.648,8.1459,35.59,11.6899
+Coarse_Sampling_dt,MATR,30s (6x Raw Decim.),30.0,Spinodal-SOFTS (Ours),spinodal_full,15810,5.845,0.6593,4.0292,4.5997,62.64,9.8214
+Coarse_Sampling_dt,MATR,60s (12x Raw Decim.),60.0,LightGBM + JA-CP,lightgbm,15810,2.9729,0.0368,1.1437,2.3641,90.02,10.1142
+Coarse_Sampling_dt,MATR,60s (12x Raw Decim.),60.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,6.1257,1.0071,4.1654,5.2654,49.82,10.1222
+Coarse_Sampling_dt,MATR,60s (12x Raw Decim.),60.0,TimeKAN + JA-CP,timekan,15810,3.9636,0.1879,2.1359,3.3379,77.41,10.0224
+Coarse_Sampling_dt,MATR,60s (12x Raw Decim.),60.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,11.2651,0.6266,9.4189,9.8024,28.29,12.156
+Coarse_Sampling_dt,MATR,60s (12x Raw Decim.),60.0,Spinodal-SOFTS (Ours),spinodal_full,15810,7.9311,1.1187,6.1152,6.2596,50.76,10.0786
+Thermal_Blackout_MT0,MATR,M_T=1 (Clean),1.0,LightGBM + JA-CP,lightgbm,15810,1.8292,0.0034,0.0,1.3505,97.05,9.3564
+Thermal_Blackout_MT0,MATR,M_T=1 (Clean),1.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,1.9603,0.0253,0.0,1.3991,96.08,9.3202
+Thermal_Blackout_MT0,MATR,M_T=1 (Clean),1.0,TimeKAN + JA-CP,timekan,15810,1.8277,0.0199,0.0,1.3565,96.6,8.7985
+Thermal_Blackout_MT0,MATR,M_T=1 (Clean),1.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,1.8462,0.0118,0.0,1.2832,97.17,10.396
+Thermal_Blackout_MT0,MATR,M_T=1 (Clean),1.0,Spinodal-SOFTS (Ours),spinodal_full,15810,1.8158,0.0308,0.0,1.3093,96.94,9.2265
+Thermal_Blackout_MT0,MATR,M_T=0 (Sensor Blackout),0.0,LightGBM + JA-CP,lightgbm,15810,2.2064,0.0048,0.3772,1.6981,95.03,9.3564
+Thermal_Blackout_MT0,MATR,M_T=0 (Sensor Blackout),0.0,Vanilla SOFTS + JA-CP,vanilla_softs,15810,3.1014,0.2395,1.1411,2.4309,86.0,9.3202
+Thermal_Blackout_MT0,MATR,M_T=0 (Sensor Blackout),0.0,TimeKAN + JA-CP,timekan,15810,2.8109,0.1835,0.9832,2.1838,85.79,8.7985
+Thermal_Blackout_MT0,MATR,M_T=0 (Sensor Blackout),0.0,Spinodal-SOFTS (H_inv),spinodal_hinv,15810,2.0313,0.0412,0.1851,1.4295,96.34,10.396
+Thermal_Blackout_MT0,MATR,M_T=0 (Sensor Blackout),0.0,Spinodal-SOFTS (Ours),spinodal_full,15810,2.096,0.0383,0.2802,1.5491,95.32,9.2265
+Voltage_Drift_mV,HUST,-20 mV,-20.0,LightGBM + JA-CP,lightgbm,11512,5.0586,0.0511,2.4405,4.1043,82.27,16.9215
+Voltage_Drift_mV,HUST,-20 mV,-20.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,5.8307,0.1129,3.3081,4.8551,70.35,13.9049
+Voltage_Drift_mV,HUST,-20 mV,-20.0,TimeKAN + JA-CP,timekan,11512,5.7772,0.2605,3.304,4.8969,68.36,13.3371
+Voltage_Drift_mV,HUST,-20 mV,-20.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,2.6465,0.1129,0.0,1.984,94.43,13.2803
+Voltage_Drift_mV,HUST,-20 mV,-20.0,Spinodal-SOFTS (Ours),spinodal_full,11512,3.9511,0.1093,1.5093,3.1807,86.88,12.4898
+Voltage_Drift_mV,HUST,-15 mV,-15.0,LightGBM + JA-CP,lightgbm,11512,4.2922,0.0434,1.6741,3.4095,88.26,16.9215
+Voltage_Drift_mV,HUST,-15 mV,-15.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,4.7017,0.0738,2.1791,3.8059,81.69,13.9049
+Voltage_Drift_mV,HUST,-15 mV,-15.0,TimeKAN + JA-CP,timekan,11512,4.6065,0.2354,2.1333,3.7835,81.39,13.3371
+Voltage_Drift_mV,HUST,-15 mV,-15.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,2.6465,0.1129,0.0,1.984,94.43,13.2803
+Voltage_Drift_mV,HUST,-15 mV,-15.0,Spinodal-SOFTS (Ours),spinodal_full,11512,3.288,0.0856,0.8462,2.5274,92.23,12.4898
+Voltage_Drift_mV,HUST,-10 mV,-10.0,LightGBM + JA-CP,lightgbm,11512,3.5432,0.0271,0.9251,2.7223,92.94,16.9215
+Voltage_Drift_mV,HUST,-10 mV,-10.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,3.655,0.0402,1.1324,2.8192,90.67,13.9049
+Voltage_Drift_mV,HUST,-10 mV,-10.0,TimeKAN + JA-CP,timekan,11512,3.5415,0.1877,1.0683,2.7527,90.67,13.3371
+Voltage_Drift_mV,HUST,-10 mV,-10.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,2.6465,0.1129,0.0,1.984,94.43,13.2803
+Voltage_Drift_mV,HUST,-10 mV,-10.0,Spinodal-SOFTS (Ours),spinodal_full,11512,2.7804,0.0567,0.3386,2.0607,95.08,12.4898
+Voltage_Drift_mV,HUST,-5 mV,-5.0,LightGBM + JA-CP,lightgbm,11512,2.915,0.0181,0.2969,2.1362,95.37,16.9215
+Voltage_Drift_mV,HUST,-5 mV,-5.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,2.8458,0.0447,0.3233,2.0602,95.64,13.9049
+Voltage_Drift_mV,HUST,-5 mV,-5.0,TimeKAN + JA-CP,timekan,11512,2.7473,0.1163,0.2741,1.9917,95.37,13.3371
+Voltage_Drift_mV,HUST,-5 mV,-5.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,2.6465,0.1129,0.0,1.984,94.43,13.2803
+Voltage_Drift_mV,HUST,-5 mV,-5.0,Spinodal-SOFTS (Ours),spinodal_full,11512,2.4878,0.0252,0.0461,1.8204,96.4,12.4898
+Voltage_Drift_mV,HUST,+0 mV,0.0,LightGBM + JA-CP,lightgbm,11512,2.6181,0.0137,0.0,1.8942,96.07,16.9215
+Voltage_Drift_mV,HUST,+0 mV,0.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,2.5225,0.0575,0.0,1.7953,96.92,13.9049
+Voltage_Drift_mV,HUST,+0 mV,0.0,TimeKAN + JA-CP,timekan,11512,2.4732,0.1166,0.0,1.7751,96.65,13.3371
+Voltage_Drift_mV,HUST,+0 mV,0.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,2.6465,0.1129,0.0,1.984,94.43,13.2803
+Voltage_Drift_mV,HUST,+0 mV,0.0,Spinodal-SOFTS (Ours),spinodal_full,11512,2.4417,0.0287,0.0,1.793,96.32,12.4898
+Voltage_Drift_mV,HUST,+5 mV,5.0,LightGBM + JA-CP,lightgbm,11512,2.7695,0.0179,0.1515,2.0921,95.06,16.9215
+Voltage_Drift_mV,HUST,+5 mV,5.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,2.8007,0.0619,0.2782,2.0995,94.98,13.9049
+Voltage_Drift_mV,HUST,+5 mV,5.0,TimeKAN + JA-CP,timekan,11512,2.8068,0.177,0.3337,2.1369,94.95,13.3371
+Voltage_Drift_mV,HUST,+5 mV,5.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,2.6465,0.1129,0.0,1.984,94.43,13.2803
+Voltage_Drift_mV,HUST,+5 mV,5.0,Spinodal-SOFTS (Ours),spinodal_full,11512,2.6096,0.0481,0.1679,1.9528,95.19,12.4898
+Voltage_Drift_mV,HUST,+10 mV,10.0,LightGBM + JA-CP,lightgbm,11512,3.2454,0.0239,0.6274,2.4783,91.37,16.9215
+Voltage_Drift_mV,HUST,+10 mV,10.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,3.4657,0.0843,0.9432,2.7389,89.82,13.9049
+Voltage_Drift_mV,HUST,+10 mV,10.0,TimeKAN + JA-CP,timekan,11512,3.5107,0.1991,1.0376,2.8172,89.23,13.3371
+Voltage_Drift_mV,HUST,+10 mV,10.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,2.6465,0.1129,0.0,1.984,94.43,13.2803
+Voltage_Drift_mV,HUST,+10 mV,10.0,Spinodal-SOFTS (Ours),spinodal_full,11512,2.9124,0.0687,0.4707,2.2376,92.55,12.4898
+Voltage_Drift_mV,HUST,+15 mV,15.0,LightGBM + JA-CP,lightgbm,11512,3.8461,0.0264,1.228,2.9434,88.01,16.9215
+Voltage_Drift_mV,HUST,+15 mV,15.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,4.278,0.1142,1.7554,3.4785,82.49,13.9049
+Voltage_Drift_mV,HUST,+15 mV,15.0,TimeKAN + JA-CP,timekan,11512,4.3479,0.1964,1.8747,3.5854,81.27,13.3371
+Voltage_Drift_mV,HUST,+15 mV,15.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,2.6465,0.1129,0.0,1.984,94.43,13.2803
+Voltage_Drift_mV,HUST,+15 mV,15.0,Spinodal-SOFTS (Ours),spinodal_full,11512,3.2754,0.0933,0.8336,2.5686,88.23,12.4898
+Voltage_Drift_mV,HUST,+20 mV,20.0,LightGBM + JA-CP,lightgbm,11512,4.4447,0.0277,1.8266,3.4003,84.71,16.9215
+Voltage_Drift_mV,HUST,+20 mV,20.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,5.1223,0.1434,2.5997,4.2127,74.41,13.9049
+Voltage_Drift_mV,HUST,+20 mV,20.0,TimeKAN + JA-CP,timekan,11512,5.2092,0.1837,2.7361,4.3485,72.19,13.3371
+Voltage_Drift_mV,HUST,+20 mV,20.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,2.6465,0.1129,0.0,1.984,94.43,13.2803
+Voltage_Drift_mV,HUST,+20 mV,20.0,Spinodal-SOFTS (Ours),spinodal_full,11512,3.6541,0.1185,1.2124,2.9042,83.71,12.4898
+Coarse_Sampling_dt,HUST,5s (Native),5.0,LightGBM + JA-CP,lightgbm,11512,2.6181,0.0137,0.0,1.8942,96.07,16.9215
+Coarse_Sampling_dt,HUST,5s (Native),5.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,2.5225,0.0575,0.0,1.7953,96.92,13.9049
+Coarse_Sampling_dt,HUST,5s (Native),5.0,TimeKAN + JA-CP,timekan,11512,2.4732,0.1166,0.0,1.7751,96.65,13.3371
+Coarse_Sampling_dt,HUST,5s (Native),5.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,2.6465,0.1129,0.0,1.984,94.43,13.2803
+Coarse_Sampling_dt,HUST,5s (Native),5.0,Spinodal-SOFTS (Ours),spinodal_full,11512,2.4417,0.0287,0.0,1.793,96.32,12.4898
+Coarse_Sampling_dt,HUST,15s (3x Raw Decim.),15.0,LightGBM + JA-CP,lightgbm,11512,2.8848,0.0136,0.2667,2.1323,95.97,17.8524
+Coarse_Sampling_dt,HUST,15s (3x Raw Decim.),15.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,7.9913,1.0084,5.4687,6.502,60.44,14.8056
+Coarse_Sampling_dt,HUST,15s (3x Raw Decim.),15.0,TimeKAN + JA-CP,timekan,11512,7.18,0.3087,4.7069,5.6383,63.02,14.266
+Coarse_Sampling_dt,HUST,15s (3x Raw Decim.),15.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,13.8544,0.7555,11.2079,11.5954,35.96,14.191
+Coarse_Sampling_dt,HUST,15s (3x Raw Decim.),15.0,Spinodal-SOFTS (Ours),spinodal_full,11512,12.1576,1.254,9.7159,9.9165,42.17,13.5022
+Coarse_Sampling_dt,HUST,30s (6x Raw Decim.),30.0,LightGBM + JA-CP,lightgbm,11512,3.092,0.0284,0.4739,2.305,95.43,18.7226
+Coarse_Sampling_dt,HUST,30s (6x Raw Decim.),30.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,8.2115,0.7984,5.689,6.8163,58.39,15.6297
+Coarse_Sampling_dt,HUST,30s (6x Raw Decim.),30.0,TimeKAN + JA-CP,timekan,11512,7.3764,0.3614,4.9033,5.8572,62.63,15.1255
+Coarse_Sampling_dt,HUST,30s (6x Raw Decim.),30.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,15.3576,1.1792,12.7112,12.7933,36.24,15.0359
+Coarse_Sampling_dt,HUST,30s (6x Raw Decim.),30.0,Spinodal-SOFTS (Ours),spinodal_full,11512,15.1071,1.9445,12.6653,12.4401,34.39,14.4215
+Coarse_Sampling_dt,HUST,60s (12x Raw Decim.),60.0,LightGBM + JA-CP,lightgbm,11512,3.4333,0.0332,0.8153,2.5728,93.54,19.7922
+Coarse_Sampling_dt,HUST,60s (12x Raw Decim.),60.0,Vanilla SOFTS + JA-CP,vanilla_softs,11512,8.3154,0.8228,5.7929,6.9482,58.9,16.641
+Coarse_Sampling_dt,HUST,60s (12x Raw Decim.),60.0,TimeKAN + JA-CP,timekan,11512,7.4274,0.3874,4.9543,5.925,63.54,16.1841
+Coarse_Sampling_dt,HUST,60s (12x Raw Decim.),60.0,Spinodal-SOFTS (H_inv),spinodal_hinv,11512,16.9912,1.5853,14.3447,14.0481,35.15,16.0776
+Coarse_Sampling_dt,HUST,60s (12x Raw Decim.),60.0,Spinodal-SOFTS (Ours),spinodal_full,11512,17.806,2.5849,15.3642,14.7005,30.86,15.5568
+Voltage_Drift_mV,SNL,-20 mV,-20.0,LightGBM + JA-CP,lightgbm,3471,5.7682,0.0514,2.184,4.5415,78.39,15.7212
+Voltage_Drift_mV,SNL,-20 mV,-20.0,Vanilla SOFTS + JA-CP,vanilla_softs,3471,7.2091,0.1266,2.9973,5.6852,81.83,19.7586
+Voltage_Drift_mV,SNL,-20 mV,-20.0,TimeKAN + JA-CP,timekan,3471,7.9124,0.3395,3.9413,6.3626,77.1,19.8046
+Voltage_Drift_mV,SNL,-20 mV,-20.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3471,2.2983,0.0856,0.0,1.7649,93.57,12.0063
+Voltage_Drift_mV,SNL,-20 mV,-20.0,Spinodal-SOFTS (Ours),spinodal_full,3471,3.3631,0.3037,0.8672,2.5938,84.52,11.8705
+Voltage_Drift_mV,SNL,-15 mV,-15.0,LightGBM + JA-CP,lightgbm,3471,5.4,0.0347,1.8158,4.1865,81.56,15.7212
+Voltage_Drift_mV,SNL,-15 mV,-15.0,Vanilla SOFTS + JA-CP,vanilla_softs,3471,6.7699,0.2039,2.5581,5.1876,83.21,19.7586
+Voltage_Drift_mV,SNL,-15 mV,-15.0,TimeKAN + JA-CP,timekan,3471,7.2311,0.3593,3.26,5.6909,81.14,19.8046
+Voltage_Drift_mV,SNL,-15 mV,-15.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3471,2.2983,0.0856,0.0,1.7649,93.57,12.0063
+Voltage_Drift_mV,SNL,-15 mV,-15.0,Spinodal-SOFTS (Ours),spinodal_full,3471,3.0497,0.171,0.5538,2.368,86.04,11.8705
+Voltage_Drift_mV,SNL,-10 mV,-10.0,LightGBM + JA-CP,lightgbm,3471,4.757,0.0467,1.1728,3.5421,86.97,15.7212
+Voltage_Drift_mV,SNL,-10 mV,-10.0,Vanilla SOFTS + JA-CP,vanilla_softs,3471,5.9357,0.2503,1.7239,4.396,87.34,19.7586
+Voltage_Drift_mV,SNL,-10 mV,-10.0,TimeKAN + JA-CP,timekan,3471,6.05,0.3976,2.0789,4.5619,86.13,19.8046
+Voltage_Drift_mV,SNL,-10 mV,-10.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3471,2.2983,0.0856,0.0,1.7649,93.57,12.0063
+Voltage_Drift_mV,SNL,-10 mV,-10.0,Spinodal-SOFTS (Ours),spinodal_full,3471,2.7497,0.1318,0.2537,2.1133,87.81,11.8705
+Voltage_Drift_mV,SNL,-5 mV,-5.0,LightGBM + JA-CP,lightgbm,3471,4.0965,0.0497,0.5122,2.8171,89.3,15.7212
+Voltage_Drift_mV,SNL,-5 mV,-5.0,Vanilla SOFTS + JA-CP,vanilla_softs,3471,4.8326,0.1901,0.6208,3.5735,91.77,19.7586
+Voltage_Drift_mV,SNL,-5 mV,-5.0,TimeKAN + JA-CP,timekan,3471,4.7563,0.2978,0.7852,3.4125,90.37,19.8046
+Voltage_Drift_mV,SNL,-5 mV,-5.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3471,2.2983,0.0856,0.0,1.7649,93.57,12.0063
+Voltage_Drift_mV,SNL,-5 mV,-5.0,Spinodal-SOFTS (Ours),spinodal_full,3471,2.5619,0.2417,0.066,1.953,89.55,11.8705
+Voltage_Drift_mV,SNL,+0 mV,0.0,LightGBM + JA-CP,lightgbm,3471,3.5842,0.0339,0.0,2.7016,91.57,15.7212
+Voltage_Drift_mV,SNL,+0 mV,0.0,Vanilla SOFTS + JA-CP,vanilla_softs,3471,4.2118,0.1522,0.0,3.3817,96.38,19.7586
+Voltage_Drift_mV,SNL,+0 mV,0.0,TimeKAN + JA-CP,timekan,3471,3.9711,0.0606,0.0,3.1557,95.75,19.8046
+Voltage_Drift_mV,SNL,+0 mV,0.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3471,2.2983,0.0856,0.0,1.7649,93.57,12.0063
+Voltage_Drift_mV,SNL,+0 mV,0.0,Spinodal-SOFTS (Ours),spinodal_full,3471,2.4959,0.2883,0.0,1.9122,91.14,11.8705
+Voltage_Drift_mV,SNL,+5 mV,5.0,LightGBM + JA-CP,lightgbm,3471,3.5973,0.0285,0.013,2.7433,93.01,15.7212
+Voltage_Drift_mV,SNL,+5 mV,5.0,Vanilla SOFTS + JA-CP,vanilla_softs,3471,4.6656,0.2398,0.4538,3.7225,96.16,19.7586
+Voltage_Drift_mV,SNL,+5 mV,5.0,TimeKAN + JA-CP,timekan,3471,4.4257,0.1213,0.4546,3.5392,96.52,19.8046
+Voltage_Drift_mV,SNL,+5 mV,5.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3471,2.2983,0.0856,0.0,1.7649,93.57,12.0063
+Voltage_Drift_mV,SNL,+5 mV,5.0,Spinodal-SOFTS (Ours),spinodal_full,3471,2.6706,0.2739,0.1746,2.0465,91.05,11.8705
+Voltage_Drift_mV,SNL,+10 mV,10.0,LightGBM + JA-CP,lightgbm,3471,3.8434,0.0473,0.2592,3.0044,91.82,15.7212
+Voltage_Drift_mV,SNL,+10 mV,10.0,Vanilla SOFTS + JA-CP,vanilla_softs,3471,5.0931,0.2146,0.8813,4.0159,93.75,19.7586
+Voltage_Drift_mV,SNL,+10 mV,10.0,TimeKAN + JA-CP,timekan,3471,4.9032,0.181,0.9321,3.881,94.0,19.8046
+Voltage_Drift_mV,SNL,+10 mV,10.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3471,2.2983,0.0856,0.0,1.7649,93.57,12.0063
+Voltage_Drift_mV,SNL,+10 mV,10.0,Spinodal-SOFTS (Ours),spinodal_full,3471,2.9224,0.2472,0.4265,2.2107,89.48,11.8705
+Voltage_Drift_mV,SNL,+15 mV,15.0,LightGBM + JA-CP,lightgbm,3471,4.0915,0.0529,0.5072,3.1769,90.69,15.7212
+Voltage_Drift_mV,SNL,+15 mV,15.0,Vanilla SOFTS + JA-CP,vanilla_softs,3471,5.2587,0.1778,1.0469,4.1433,92.64,19.7586
+Voltage_Drift_mV,SNL,+15 mV,15.0,TimeKAN + JA-CP,timekan,3471,5.0702,0.236,1.0992,4.0052,92.9,19.8046
+Voltage_Drift_mV,SNL,+15 mV,15.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3471,2.2983,0.0856,0.0,1.7649,93.57,12.0063
+Voltage_Drift_mV,SNL,+15 mV,15.0,Spinodal-SOFTS (Ours),spinodal_full,3471,3.0629,0.2309,0.567,2.3081,88.78,11.8705
+Voltage_Drift_mV,SNL,+20 mV,20.0,LightGBM + JA-CP,lightgbm,3471,4.244,0.0556,0.6598,3.2693,89.1,15.7212
+Voltage_Drift_mV,SNL,+20 mV,20.0,Vanilla SOFTS + JA-CP,vanilla_softs,3471,5.3496,0.1505,1.1378,4.21,92.05,19.7586
+Voltage_Drift_mV,SNL,+20 mV,20.0,TimeKAN + JA-CP,timekan,3471,5.1265,0.2575,1.1554,4.0422,92.55,19.8046
+Voltage_Drift_mV,SNL,+20 mV,20.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3471,2.2983,0.0856,0.0,1.7649,93.57,12.0063
+Voltage_Drift_mV,SNL,+20 mV,20.0,Spinodal-SOFTS (Ours),spinodal_full,3471,3.1634,0.2239,0.6675,2.3823,88.23,11.8705
+Coarse_Sampling_dt,SNL,120s (Native Multi-Temp),120.0,LightGBM + JA-CP,lightgbm,3471,3.5842,0.0339,0.0,2.7016,91.57,15.7212
+Coarse_Sampling_dt,SNL,120s (Native Multi-Temp),120.0,Vanilla SOFTS + JA-CP,vanilla_softs,3471,4.2118,0.1522,0.0,3.3817,96.38,19.7586
+Coarse_Sampling_dt,SNL,120s (Native Multi-Temp),120.0,TimeKAN + JA-CP,timekan,3471,3.9711,0.0606,0.0,3.1557,95.75,19.8046
+Coarse_Sampling_dt,SNL,120s (Native Multi-Temp),120.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3471,2.2983,0.0856,0.0,1.7649,93.57,12.0063
+Coarse_Sampling_dt,SNL,120s (Native Multi-Temp),120.0,Spinodal-SOFTS (Ours),spinodal_full,3471,2.4959,0.2883,0.0,1.9122,91.14,11.8705
+Thermal_Blackout_MT0,SNL,M_T=1 (Clean),1.0,LightGBM + JA-CP,lightgbm,3471,3.5842,0.0339,0.0,2.7016,91.57,15.7212
+Thermal_Blackout_MT0,SNL,M_T=1 (Clean),1.0,Vanilla SOFTS + JA-CP,vanilla_softs,3471,4.2118,0.1522,0.0,3.3817,96.38,19.7586
+Thermal_Blackout_MT0,SNL,M_T=1 (Clean),1.0,TimeKAN + JA-CP,timekan,3471,3.9711,0.0606,0.0,3.1557,95.75,19.8046
+Thermal_Blackout_MT0,SNL,M_T=1 (Clean),1.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3471,2.2983,0.0856,0.0,1.7649,93.57,12.0063
+Thermal_Blackout_MT0,SNL,M_T=1 (Clean),1.0,Spinodal-SOFTS (Ours),spinodal_full,3471,2.4959,0.2883,0.0,1.9122,91.14,11.8705
+Thermal_Blackout_MT0,SNL,M_T=0 (Sensor Blackout),0.0,LightGBM + JA-CP,lightgbm,3471,4.1125,0.0582,0.5283,3.1677,88.08,15.7212
+Thermal_Blackout_MT0,SNL,M_T=0 (Sensor Blackout),0.0,Vanilla SOFTS + JA-CP,vanilla_softs,3471,5.2898,0.198,1.0781,4.2409,91.97,19.7586
+Thermal_Blackout_MT0,SNL,M_T=0 (Sensor Blackout),0.0,TimeKAN + JA-CP,timekan,3471,4.9195,0.0794,0.9484,3.9272,94.65,19.8046
+Thermal_Blackout_MT0,SNL,M_T=0 (Sensor Blackout),0.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3471,4.0115,0.0658,1.7132,3.3022,78.89,12.0063
+Thermal_Blackout_MT0,SNL,M_T=0 (Sensor Blackout),0.0,Spinodal-SOFTS (Ours),spinodal_full,3471,3.7392,0.1261,1.2433,2.978,80.97,11.8705
+Voltage_Drift_mV,NAION,-20 mV,-20.0,LightGBM + JA-CP,lightgbm,3101,1.7863,0.0272,0.0649,1.1552,90.84,8.253
+Voltage_Drift_mV,NAION,-20 mV,-20.0,Vanilla SOFTS + JA-CP,vanilla_softs,3101,1.7774,0.0376,0.1479,1.1365,91.76,7.5283
+Voltage_Drift_mV,NAION,-20 mV,-20.0,TimeKAN + JA-CP,timekan,3101,1.6934,0.0406,0.1446,1.1313,95.04,7.8293
+Voltage_Drift_mV,NAION,-20 mV,-20.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3101,1.414,0.0637,0.0,0.7947,95.61,9.4813
+Voltage_Drift_mV,NAION,-20 mV,-20.0,Spinodal-SOFTS (Ours),spinodal_full,3101,1.3314,0.0367,0.6399,1.1676,57.99,2.8297
+Voltage_Drift_mV,NAION,-15 mV,-15.0,LightGBM + JA-CP,lightgbm,3101,1.7577,0.0267,0.0363,1.1164,91.3,8.253
+Voltage_Drift_mV,NAION,-15 mV,-15.0,Vanilla SOFTS + JA-CP,vanilla_softs,3101,1.7152,0.0374,0.0858,1.0537,92.83,7.5283
+Voltage_Drift_mV,NAION,-15 mV,-15.0,TimeKAN + JA-CP,timekan,3101,1.6365,0.0528,0.0877,1.0676,95.79,7.8293
+Voltage_Drift_mV,NAION,-15 mV,-15.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3101,1.414,0.0637,0.0,0.7947,95.61,9.4813
+Voltage_Drift_mV,NAION,-15 mV,-15.0,Spinodal-SOFTS (Ours),spinodal_full,3101,1.1218,0.0339,0.4303,0.9414,68.27,2.8297
+Voltage_Drift_mV,NAION,-10 mV,-10.0,LightGBM + JA-CP,lightgbm,3101,1.7383,0.0261,0.0169,1.0952,91.67,8.253
+Voltage_Drift_mV,NAION,-10 mV,-10.0,Vanilla SOFTS + JA-CP,vanilla_softs,3101,1.6694,0.0384,0.04,0.9932,93.6,7.5283
+Voltage_Drift_mV,NAION,-10 mV,-10.0,TimeKAN + JA-CP,timekan,3101,1.5935,0.0647,0.0446,1.0227,96.16,7.8293
+Voltage_Drift_mV,NAION,-10 mV,-10.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3101,1.414,0.0637,0.0,0.7947,95.61,9.4813
+Voltage_Drift_mV,NAION,-10 mV,-10.0,Spinodal-SOFTS (Ours),spinodal_full,3101,0.931,0.0297,0.2395,0.7254,80.94,2.8297
+Voltage_Drift_mV,NAION,-5 mV,-5.0,LightGBM + JA-CP,lightgbm,3101,1.7268,0.0259,0.0054,1.0829,91.68,8.253
+Voltage_Drift_mV,NAION,-5 mV,-5.0,Vanilla SOFTS + JA-CP,vanilla_softs,3101,1.6408,0.0406,0.0113,0.9578,93.87,7.5283
+Voltage_Drift_mV,NAION,-5 mV,-5.0,TimeKAN + JA-CP,timekan,3101,1.5643,0.0751,0.0155,0.996,96.43,7.8293
+Voltage_Drift_mV,NAION,-5 mV,-5.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3101,1.414,0.0637,0.0,0.7947,95.61,9.4813
+Voltage_Drift_mV,NAION,-5 mV,-5.0,Spinodal-SOFTS (Ours),spinodal_full,3101,0.7774,0.0228,0.0859,0.536,90.47,2.8297
+Voltage_Drift_mV,NAION,+0 mV,0.0,LightGBM + JA-CP,lightgbm,3101,1.7214,0.0256,0.0,1.0795,91.79,8.253
+Voltage_Drift_mV,NAION,+0 mV,0.0,Vanilla SOFTS + JA-CP,vanilla_softs,3101,1.6294,0.0444,0.0,0.948,93.77,7.5283
+Voltage_Drift_mV,NAION,+0 mV,0.0,TimeKAN + JA-CP,timekan,3101,1.5488,0.0833,0.0,0.9833,96.45,7.8293
+Voltage_Drift_mV,NAION,+0 mV,0.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3101,1.414,0.0637,0.0,0.7947,95.61,9.4813
+Voltage_Drift_mV,NAION,+0 mV,0.0,Spinodal-SOFTS (Ours),spinodal_full,3101,0.6915,0.0134,0.0,0.4232,94.65,2.8297
+Voltage_Drift_mV,NAION,+5 mV,5.0,LightGBM + JA-CP,lightgbm,3101,1.7219,0.0251,0.0005,1.0874,91.7,8.253
+Voltage_Drift_mV,NAION,+5 mV,5.0,Vanilla SOFTS + JA-CP,vanilla_softs,3101,1.635,0.0502,0.0056,0.957,93.52,7.5283
+Voltage_Drift_mV,NAION,+5 mV,5.0,TimeKAN + JA-CP,timekan,3101,1.5462,0.089,-0.0027,0.9808,96.36,7.8293
+Voltage_Drift_mV,NAION,+5 mV,5.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3101,1.414,0.0637,0.0,0.7947,95.61,9.4813
+Voltage_Drift_mV,NAION,+5 mV,5.0,Spinodal-SOFTS (Ours),spinodal_full,3101,0.704,0.0138,0.0124,0.451,93.66,2.8297
+Voltage_Drift_mV,NAION,+10 mV,10.0,LightGBM + JA-CP,lightgbm,3101,1.7232,0.0247,0.0018,1.0982,91.78,8.253
+Voltage_Drift_mV,NAION,+10 mV,10.0,Vanilla SOFTS + JA-CP,vanilla_softs,3101,1.6564,0.0583,0.0269,0.9847,93.19,7.5283
+Voltage_Drift_mV,NAION,+10 mV,10.0,TimeKAN + JA-CP,timekan,3101,1.5553,0.092,0.0065,0.989,96.21,7.8293
+Voltage_Drift_mV,NAION,+10 mV,10.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3101,1.414,0.0637,0.0,0.7947,95.61,9.4813
+Voltage_Drift_mV,NAION,+10 mV,10.0,Spinodal-SOFTS (Ours),spinodal_full,3101,0.8152,0.0239,0.1237,0.5904,88.4,2.8297
+Voltage_Drift_mV,NAION,+15 mV,15.0,LightGBM + JA-CP,lightgbm,3101,1.7302,0.0242,0.0088,1.1139,91.72,8.253
+Voltage_Drift_mV,NAION,+15 mV,15.0,Vanilla SOFTS + JA-CP,vanilla_softs,3101,1.692,0.0683,0.0625,1.0315,92.3,7.5283
+Voltage_Drift_mV,NAION,+15 mV,15.0,TimeKAN + JA-CP,timekan,3101,1.5749,0.0924,0.0261,1.0087,96.02,7.8293
+Voltage_Drift_mV,NAION,+15 mV,15.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3101,1.414,0.0637,0.0,0.7947,95.61,9.4813
+Voltage_Drift_mV,NAION,+15 mV,15.0,Spinodal-SOFTS (Ours),spinodal_full,3101,0.9971,0.0315,0.3056,0.8092,78.43,2.8297
+Voltage_Drift_mV,NAION,+20 mV,20.0,LightGBM + JA-CP,lightgbm,3101,1.7419,0.0239,0.0205,1.1336,91.47,8.253
+Voltage_Drift_mV,NAION,+20 mV,20.0,Vanilla SOFTS + JA-CP,vanilla_softs,3101,1.7399,0.0799,0.1105,1.0944,91.18,7.5283
+Voltage_Drift_mV,NAION,+20 mV,20.0,TimeKAN + JA-CP,timekan,3101,1.6035,0.0904,0.0546,1.0393,95.5,7.8293
+Voltage_Drift_mV,NAION,+20 mV,20.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3101,1.414,0.0637,0.0,0.7947,95.61,9.4813
+Voltage_Drift_mV,NAION,+20 mV,20.0,Spinodal-SOFTS (Ours),spinodal_full,3101,1.2222,0.0364,0.5307,1.0639,64.14,2.8297
+EOL_Knee_SOH_lt_85pct,MATR,SOH < 85% Knee Zone,85.0,LightGBM + JA-CP,lightgbm,3157,2.5711,0.0103,0.7419,2.0445,91.51,9.2499
+EOL_Knee_SOH_lt_85pct,MATR,SOH < 85% Knee Zone,85.0,TimeMixer + JA-CP,timemixer,3157,2.8013,0.043,0.9622,2.1901,87.27,8.7414
+EOL_Knee_SOH_lt_85pct,MATR,SOH < 85% Knee Zone,85.0,Vanilla SOFTS + JA-CP,vanilla_softs,3157,3.0197,0.0689,1.0594,2.3326,87.18,9.1419
+EOL_Knee_SOH_lt_85pct,MATR,SOH < 85% Knee Zone,85.0,TimeKAN + JA-CP,timekan,3157,2.7372,0.0676,0.9095,2.1906,88.83,8.6172
+EOL_Knee_SOH_lt_85pct,MATR,SOH < 85% Knee Zone,85.0,Spinodal-SOFTS (H_inv),spinodal_hinv,3157,2.8607,0.0636,1.0145,2.2027,90.31,10.0573
+EOL_Knee_SOH_lt_85pct,MATR,SOH < 85% Knee Zone,85.0,Spinodal-SOFTS (Ours),spinodal_full,3157,2.8663,0.0747,1.0505,2.285,88.62,9.0862
+EOL_Knee_SOH_lt_85pct,HUST,SOH < 85% Knee Zone,85.0,LightGBM + JA-CP,lightgbm,1488,2.5006,0.0319,-0.1175,1.8584,95.13,16.6009
+EOL_Knee_SOH_lt_85pct,HUST,SOH < 85% Knee Zone,85.0,TimeMixer + JA-CP,timemixer,1488,2.4766,0.0572,-0.0151,1.8044,94.8,12.9672
+EOL_Knee_SOH_lt_85pct,HUST,SOH < 85% Knee Zone,85.0,Vanilla SOFTS + JA-CP,vanilla_softs,1488,2.3021,0.19,-0.2205,1.6019,98.06,13.5809
+EOL_Knee_SOH_lt_85pct,HUST,SOH < 85% Knee Zone,85.0,TimeKAN + JA-CP,timekan,1488,2.2734,0.3078,-0.1998,1.6962,97.94,13.011
+EOL_Knee_SOH_lt_85pct,HUST,SOH < 85% Knee Zone,85.0,Spinodal-SOFTS (H_inv),spinodal_hinv,1488,2.4449,0.2015,-0.2015,1.8066,96.02,13.0397
+EOL_Knee_SOH_lt_85pct,HUST,SOH < 85% Knee Zone,85.0,Spinodal-SOFTS (Ours),spinodal_full,1488,2.3335,0.1348,-0.1083,1.7929,95.42,12.1456
+EOL_Knee_SOH_lt_85pct,SNL,SOH < 85% Knee Zone,85.0,LightGBM + JA-CP,lightgbm,1223,4.8711,0.0687,1.2868,3.749,78.15,15.9104
+EOL_Knee_SOH_lt_85pct,SNL,SOH < 85% Knee Zone,85.0,TimeMixer + JA-CP,timemixer,1223,5.633,0.0982,0.5916,4.7066,88.72,24.7366
+EOL_Knee_SOH_lt_85pct,SNL,SOH < 85% Knee Zone,85.0,Vanilla SOFTS + JA-CP,vanilla_softs,1223,5.1853,0.3224,0.9736,4.2926,90.2,19.7923
+EOL_Knee_SOH_lt_85pct,SNL,SOH < 85% Knee Zone,85.0,TimeKAN + JA-CP,timekan,1223,4.9339,0.0971,0.9628,3.9766,88.18,20.14
+EOL_Knee_SOH_lt_85pct,SNL,SOH < 85% Knee Zone,85.0,Spinodal-SOFTS (H_inv),spinodal_hinv,1223,2.6391,0.1844,0.3408,2.0144,84.4,11.9544
+EOL_Knee_SOH_lt_85pct,SNL,SOH < 85% Knee Zone,85.0,Spinodal-SOFTS (Ours),spinodal_full,1223,2.6897,0.2344,0.1938,2.1664,80.28,11.5031
+EOL_Knee_SOH_lt_85pct,NAION,SOH < 85% Knee Zone,85.0,LightGBM + JA-CP,lightgbm,2025,1.3015,0.0217,-0.4199,0.9279,94.42,8.0402
+EOL_Knee_SOH_lt_85pct,NAION,SOH < 85% Knee Zone,85.0,TimeMixer + JA-CP,timemixer,2025,1.0341,0.0525,-0.6506,0.8806,98.98,7.6588
+EOL_Knee_SOH_lt_85pct,NAION,SOH < 85% Knee Zone,85.0,Vanilla SOFTS + JA-CP,vanilla_softs,2025,0.9553,0.0806,-0.6741,0.7656,95.94,7.3592
+EOL_Knee_SOH_lt_85pct,NAION,SOH < 85% Knee Zone,85.0,TimeKAN + JA-CP,timekan,2025,1.0631,0.0794,-0.4857,0.85,98.64,7.6542
+EOL_Knee_SOH_lt_85pct,NAION,SOH < 85% Knee Zone,85.0,Spinodal-SOFTS (H_inv),spinodal_hinv,2025,1.0098,0.1259,-0.4041,0.6888,96.93,9.2896
+EOL_Knee_SOH_lt_85pct,NAION,SOH < 85% Knee Zone,85.0,Spinodal-SOFTS (Ours),spinodal_full,2025,0.4325,0.0488,-0.259,0.3437,98.65,2.7865

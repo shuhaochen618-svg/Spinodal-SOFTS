@@ -1,0 +1,35 @@
+\begin{table}[!htbp]
+\centering
+\caption{Computational complexity, isolated single-core 1-thread CPU edge inference latency (both TorchScript JIT median [IQR] / min and Python Eager median, measured in an isolated P-core subprocess free of OpenMP thread-pool contention), and full 5-seed $3\times 3$ $(N_q, G)$ hyperparameter grid sensitivity ($\{42, 2024, 2025, 2026, 777\}$, re-mining $\mathbf{\Psi}_{\mathrm{CH}}$ strictly on $\textsf{Inner-Train}$ per fold for $N_q \in \{32, 64, 96\}$).}
+\label{tab:efficiency_sensitivity}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrccccc}
+\toprule
+Section & Model / Grid Configuration & Params & Approx.\ MACs & 1T JIT Med.\ [IQR] (ms) & 1T JIT Min / Eager (ms) & MATR RMSE $\pm$ SD (\%) & MATR $\mathcal{B}_1$ (\%) & HUST RMSE $\pm$ SD (\%) & HUST $\mathcal{B}_1$ (\%) & 298c Rank / $\mathrm{PICP}_{95}$ \\
+\midrule
+5A. Complexity & Ridge + JA-CP & 27 & 27 & 0.001 [0.002] & 0.001 / 0.001 & 2.539 $\pm$ 0.000 & 2.628 & 4.572 $\pm$ 0.000 & 4.170 & 8.614 \\
+ & LightGBM + JA-CP & 18,228 & 4,054 & 0.042 [0.005] & 0.036 / 0.042 & 1.829 $\pm$ 0.003 & \underline{1.639} & 2.618 $\pm$ 0.014 & 2.387 & 6.221 \\
+ & 1D-ResCNN + JA-CP & 75,842 & 4,486,704 & 0.257 [0.039] & 0.241 / 0.508 & 1.877 $\pm$ 0.043 & 1.789 & 2.736 $\pm$ 0.093 & 2.483 & 6.872 \\
+ & BiGRU + JA-CP & 64,030 & 3,743,920 & 3.916 [0.206] & 3.784 / 4.127 & 1.761 $\pm$ 0.023 & 1.643 & 2.641 $\pm$ 0.098 & 2.332 & \underline{5.832} \\
+ & DLinear + JA-CP & 10,417 & 25,392 & 0.062 [0.009] & 0.060 / 0.107 & 1.948 $\pm$ 0.042 & 1.818 & 2.795 $\pm$ 0.050 & 2.522 & 6.584 \\
+ & PatchTST + JA-CP & 75,417 & 103,744 & 0.521 [0.063] & 0.457 / 0.730 & 1.831 $\pm$ 0.045 & 1.721 & 2.918 $\pm$ 0.128 & 2.848 & 6.393 \\
+ & iTransformer + JA-CP & 60,177 & 36,928 & 0.146 [0.043] & 0.140 / 0.329 & 1.877 $\pm$ 0.036 & 1.724 & 2.739 $\pm$ 0.059 & 2.550 & 6.993 \\
+ & TimeMixer + JA-CP & 20,937 & 495,424 & 0.308 [0.073] & 0.276 / 0.548 & 1.839 $\pm$ 0.021 & 1.706 & 2.492 $\pm$ 0.053 & 2.313 & 6.161 \\
+ & Vanilla SOFTS + JA-CP & 77,776 & 252,160 & 0.178 [0.037] & 0.164 / 0.435 & 1.960 $\pm$ 0.025 & 1.823 & 2.522 $\pm$ 0.058 & 2.422 & 6.530 \\
+ & TimeKAN + JA-CP & 50,701 & 270,208 & 0.285 [0.046] & 0.262 / 0.440 & 1.828 $\pm$ 0.020 & 1.699 & 2.473 $\pm$ 0.117 & 2.358 & 6.420 \\
+ & Spinodal-SOFTS ($\mathcal{H}_{\mathrm{inv}}$) & 86,575 & 913,381 & 0.647 [0.054] & 0.606 / 1.256 & 1.846 $\pm$ 0.012 & 1.647 & 2.647 $\pm$ 0.113 & \underline{2.257} & 5.869 \\
+ & \textbf{Spinodal-SOFTS (Ours)} & 86,575 & 913,381 & 0.702 [0.062] & 0.639 / 1.482 & 1.816 $\pm$ 0.031 & \textbf{1.591} & 2.442 $\pm$ 0.029 & \textbf{2.182} & \textbf{5.510} \\
+\midrule
+5B. $(N_q,G)$ Grid & Spinodal-SOFTS ($N_q=32,\; G=4$) & 75,823 & 773,605 & 0.671 [0.056] & 0.630 / 1.326 & 1.868 $\pm$ 0.082 & 1.673 & 2.458 $\pm$ 0.063 & 2.239 & PICP: 96.77\% \\
+ & Spinodal-SOFTS ($N_q=32,\; G=6$) & 85,039 & 893,413 & 0.670 [0.062] & 0.637 / 1.257 & 1.827 $\pm$ 0.022 & 1.582 & 2.474 $\pm$ 0.070 & 2.235 & PICP: 97.22\% \\
+ & Spinodal-SOFTS ($N_q=32,\; G=8$) & 94,255 & 1,013,221 & 0.667 [0.029] & 0.647 / 1.274 & 1.843 $\pm$ 0.023 & 1.607 & 2.523 $\pm$ 0.076 & 2.262 & PICP: 97.17\% \\
+ & Spinodal-SOFTS ($N_q=64,\; G=4$) & 77,359 & 793,573 & 0.641 [0.043] & 0.622 / 1.282 & 1.856 $\pm$ 0.018 & 1.626 & 2.414 $\pm$ 0.087 & 2.175 & PICP: 96.97\% \\
+ & Spinodal-SOFTS ($N_q=64,\; G=6$) & 86,575 & 913,381 & 0.661 [0.037] & 0.637 / 1.286 & 1.816 $\pm$ 0.031 & 1.591 & 2.442 $\pm$ 0.029 & 2.182 & PICP: 96.94\% \\
+ & Spinodal-SOFTS ($N_q=64,\; G=8$) & 95,791 & 1,033,189 & 0.716 [0.051] & 0.659 / 1.298 & 1.823 $\pm$ 0.054 & 1.630 & 2.406 $\pm$ 0.036 & 2.131 & PICP: 97.17\% \\
+ & Spinodal-SOFTS ($N_q=96,\; G=4$) & 78,895 & 813,541 & 0.647 [0.030] & 0.626 / 1.274 & 1.877 $\pm$ 0.052 & 1.686 & 2.456 $\pm$ 0.068 & 2.224 & PICP: 96.41\% \\
+ & Spinodal-SOFTS ($N_q=96,\; G=6$) & 88,111 & 933,349 & 0.658 [0.035] & 0.636 / 1.289 & 1.853 $\pm$ 0.052 & 1.644 & 2.423 $\pm$ 0.040 & 2.197 & PICP: 96.48\% \\
+ & Spinodal-SOFTS ($N_q=96,\; G=8$) & 97,327 & 1,053,157 & 0.696 [0.038] & 0.660 / 1.330 & 1.840 $\pm$ 0.028 & 1.616 & 2.472 $\pm$ 0.032 & 2.214 & PICP: 96.87\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

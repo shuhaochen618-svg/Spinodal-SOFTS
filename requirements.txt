@@ -1,0 +1,11 @@
+# Tested Python 3.10+ environment packages for Spinodal-SOFTS
+numpy>=1.26.4
+scipy>=1.13.1
+pandas>=1.5.3
+pyarrow>=24.0.0
+torch>=2.0.0
+scikit-learn>=1.6.1
+lightgbm>=4.6.0
+shap>=0.46.0
+matplotlib>=3.7.2
+psutil>=5.9.0

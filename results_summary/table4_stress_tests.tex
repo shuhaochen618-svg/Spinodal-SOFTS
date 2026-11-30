@@ -1,0 +1,43 @@
+\begin{table}[!htbp]
+\centering
+\caption{Post-deployment robustness under voltage-offset, sampling-rate, temperature-sensor, and low-SOH stress conditions (5 folds $\times$ 5 seeds). Families 4A--4C evaluate frozen checkpoints without retraining or interval recalibration under constant additive voltage offsets ($\delta_V \in [-20, +20]\,\mathrm{mV}$), raw-frame subsampling ($5\,\mathrm{s}\to 60\,\mathrm{s}$, contrasted with native $120\,\mathrm{s}$ $\mathrm{SNL\text{-}LFP}$), and thermistor blackout ($M_T: 1\to 0$). Family 4D slices out-of-fold test predictions over low-SOH windows ($\mathrm{SOH} < 85\%$). Entries report 5-seed mean $\mathrm{RMSE}$ (pp) $[\mathrm{PICP}_{95}\ (\%)]$.}
+\label{tab:stress_tests}
+\footnotesize
+\setlength{\tabcolsep}{4.2pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+Stress Condition & Cohort \& Regime & LightGBM & Vanilla SOFTS & TimeKAN & Ours ($\mathcal{H}_{\mathrm{inv}}$) & \textbf{Ours (Full)} \\
+\midrule
+4A.\ Voltage Offset & MATR: $-20\,\mathrm{mV}$ & 4.760 [74.3] & 4.645 [67.8] & 4.541 [64.0] & \textbf{1.846 [97.2]} & \underline{3.160 [84.2]} \\
+ & MATR: $-10\,\mathrm{mV}$ & 3.428 [86.4] & 3.152 [84.7] & 3.005 [84.3] & \textbf{1.846 [97.2]} & \underline{2.392 [92.5]} \\
+ & MATR: $0\,\mathrm{mV}$ (Clean) & 1.829 [97.0] & 1.960 [96.1] & \underline{1.828 [96.6]} & 1.846 [97.2] & \textbf{1.816 [96.9]} \\
+ & MATR: $+10\,\mathrm{mV}$ & 2.987 [90.0] & 2.944 [86.1] & 2.799 [86.1] & \textbf{1.846 [97.2]} & \underline{1.908 [97.1]} \\
+ & MATR: $+20\,\mathrm{mV}$ & 4.767 [65.6] & 5.344 [53.9] & 5.023 [52.6] & \textbf{1.846 [97.2]} & \underline{2.708 [90.7]} \\
+ & HUST: $-20\,\mathrm{mV}$ & 5.059 [82.3] & 5.831 [70.3] & 5.777 [68.4] & \textbf{2.647 [94.4]} & \underline{3.951 [86.9]} \\
+ & HUST: $0\,\mathrm{mV}$ (Clean) & 2.618 [96.1] & 2.522 [96.9] & \underline{2.473 [96.7]} & 2.647 [94.4] & \textbf{2.442 [96.3]} \\
+ & HUST: $+20\,\mathrm{mV}$ & 4.445 [84.7] & 5.122 [74.4] & 5.209 [72.2] & \textbf{2.647 [94.4]} & \underline{3.654 [83.7]} \\
+ & SNL-LFP: $-20\,\mathrm{mV}$ & 5.768 [78.4] & 7.209 [81.8] & 7.912 [77.1] & \textbf{2.298 [93.6]} & \underline{3.363 [84.5]} \\
+ & SNL-LFP: $0\,\mathrm{mV}$ (Clean) & 3.584 [91.6] & 4.212 [96.4] & 3.971 [95.8] & \textbf{2.298 [93.6]} & \underline{2.496 [91.1]} \\
+ & SNL-LFP: $+20\,\mathrm{mV}$ & 4.244 [89.1] & 5.350 [92.0] & 5.127 [92.5] & \textbf{2.298 [93.6]} & \underline{3.163 [88.2]} \\
+\midrule
+4B.\ Sampling Rate & MATR: $5\,\mathrm{s}$ (Native) & 1.829 [97.0] & 1.960 [96.1] & \underline{1.828 [96.6]} & 1.846 [97.2] & \textbf{1.816 [96.9]} \\
+ & MATR: $15\,\mathrm{s}$ ($3\times$ Decim.) & \textbf{2.430 [93.2]} & 4.425 [70.0] & \underline{3.191 [83.7]} & 6.442 [56.8] & 3.796 [78.3] \\
+ & MATR: $30\,\mathrm{s}$ ($6\times$ Decim.) & \textbf{2.531 [93.3]} & 5.610 [55.0] & \underline{3.619 [79.8]} & 9.494 [35.6] & 5.845 [62.6] \\
+ & MATR: $60\,\mathrm{s}$ ($12\times$ Decim.) & \textbf{2.973 [90.0]} & 6.126 [49.8] & \underline{3.964 [77.4]} & 11.265 [28.3] & 7.931 [50.8] \\
+ & HUST: $5\,\mathrm{s}$ (Native) & 2.618 [96.1] & 2.522 [96.9] & \underline{2.473 [96.7]} & 2.647 [94.4] & \textbf{2.442 [96.3]} \\
+ & HUST: $30\,\mathrm{s}$ ($6\times$ Decim.) & \textbf{3.092 [95.4]} & 8.211 [58.4] & \underline{7.376 [62.6]} & 15.358 [36.2] & 15.107 [34.4] \\
+ & HUST: $60\,\mathrm{s}$ ($12\times$ Decim.) & \textbf{3.433 [93.5]} & 8.315 [58.9] & \underline{7.427 [63.5]} & 16.991 [35.1] & 17.806 [30.9] \\
+ & SNL-LFP: $120\,\mathrm{s}$ (Native) & 3.584 [91.6] & 4.212 [96.4] & 3.971 [95.8] & \textbf{2.298 [93.6]} & \underline{2.496 [91.1]} \\
+\midrule
+4C.\ Temp.\ Blackout & MATR: $M_T=1 \to 0$ & 2.206 [95.0] & 3.101 [86.0] & 2.811 [85.8] & \textbf{2.031 [96.3]} & \underline{2.096 [95.3]} \\
+ & SNL-LFP: $M_T=1 \to 0$ & 4.112 [88.1] & 5.290 [92.0] & 4.920 [94.7] & \underline{4.011 [78.9]} & \textbf{3.739 [81.0]} \\
+\midrule
+4D.\ Low-SOH ($<85\%$) & MATR ($n=3{,}157$) & \textbf{2.571 [91.5]} & 3.020 [87.2] & \underline{2.737 [88.8]} & 2.861 [90.3] & 2.866 [88.6] \\
+ & HUST ($n=1{,}488$) & 2.501 [95.1] & \underline{2.302 [98.1]} & \textbf{2.273 [97.9]} & 2.445 [96.0] & 2.333 [95.4] \\
+ & SNL-LFP ($n=1{,}223$) & 4.871 [78.2] & 5.185 [90.2] & 4.934 [88.2] & \textbf{2.639 [84.4]} & \underline{2.690 [80.3]} \\
+ & Na-ion ($n=2{,}025$) & 1.302 [94.4] & \underline{0.955 [95.9]} & 1.063 [98.6] & 1.010 [96.9] & \textbf{0.432 [98.7]} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

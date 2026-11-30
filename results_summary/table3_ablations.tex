@@ -1,0 +1,64 @@
+\begin{table}[!htbp]
+\centering
+\caption{Decoupled single-mechanism ablation study across all four certified cohorts (12 variants $\times$ 5 folds $\times$ 5 seeds $\{42, 2024, 2025, 2026, 777\}$, $10{,}000$-replicate cell-clustered paired bootstrap). Removing $\mathrm{SS\text{-}PC}$ strictly withholds all relative-charge features and $\mathrm{SS\text{-}PC}$ $\|\mathcal{J}_q\|$ from both network and conformal calibrator; $\text{w/o-JACP}$ evaluates per-seed homoscedastic conformal calibration against identical point predictions. $\Delta\mathrm{RMSE} = \mathrm{RMSE}_{\mathrm{Full}} - \mathrm{RMSE}_{\mathrm{Variant}}$ ($^{*}p<0.05$, $^{**}p<0.01$, $^{***}p<0.001$ when Full improves over Variant; $^{\dagger}p<0.05$ when Variant has lower RMSE on clean isothermal data).}
+\label{tab:ablations}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccccr}
+\toprule
+Cohort & Ablation Variant & RMSE $\pm$ SD (\%) $\downarrow$ & MAE (\%) $\downarrow$ & Flat $\mathrm{RMSE}_{\mathcal{B}_1}$ (\%) $\downarrow$ & $\mathrm{PICP}_{95}$ (\%) & $\mathrm{PICP}_{\mathcal{B}_1 / \mathcal{B}_3}$ (\%) & $\mathrm{MPIW}_{\mathcal{B}_1 / \mathcal{B}_3}$ (\%) & $\mathrm{MPIW}_{95}$ (\%) & $\Delta\mathrm{RMSE}$ [95\% Boot CI] \\
+\midrule
+\textbf{MATR} & \textbf{Full Spinodal-SOFTS (Ours)} & 1.816 $\pm$ 0.031 & 1.309 & 1.591 & 96.94 & 98.4 / 95.2 & 9.98 / 8.79 & 9.23 & Ref. \\
+ & w/o-SSPC (Raw Time $\mathbf{X}_{\mathrm{time}}$) & 1.886 $\pm$ 0.037 & 1.370 & 1.756 & 96.65 & 98.0 / 94.8 & 10.92 / 8.76 & 9.82 & $-0.070\;[-0.179,+0.036]$ \\
+ & $\mathcal{H}_{\mathrm{inv}}$-Only (w/o $\mathcal{H}_{\mathrm{Gibbs}}$) & 1.846 $\pm$ 0.012 & 1.283 & 1.647 & 97.17 & 98.9 / 95.3 & 12.26 / 9.21 & 10.40 & $-0.030\;[-0.131,+0.065]$ \\
+ & w/o-Curvature ($D^{(1)}=D^{(2)}=0$) & 2.114 $\pm$ 0.033 & 1.546 & 1.967 & 96.12 & 97.4 / 94.4 & 10.25 / 9.57 & 9.89 & $-0.298\;[-0.366,-0.226]^{***}$ \\
+ & w/o-$R_{\mathrm{prior}}$ (Step-IR Only) & 1.938 $\pm$ 0.070 & 1.392 & 1.738 & 96.69 & 98.1 / 94.8 & 10.17 / 9.10 & 9.57 & $-0.122\;[-0.182,-0.065]^{***}$ \\
+ & w/o-ObsGate ($\eta_{\mathrm{obs}}=0$) & \textbf{1.569 $\pm$ 0.036} & 1.160 & \textbf{1.437} & 96.73 & 98.0 / 95.2 & 8.52 / 7.30 & 7.79 & $+0.246\;[+0.184,+0.311]^{\dagger}$ \\
+ & w/o-MiningBasis ($\beta_{\mathrm{ch}}=0$) & 1.878 $\pm$ 0.028 & 1.347 & 1.681 & 97.02 & 98.6 / 95.2 & 11.09 / 8.91 & 9.75 & $-0.062\;[-0.097,-0.028]^{***}$ \\
+ & w/o-SplineKAN (B-Spline Off) & 1.815 $\pm$ 0.042 & 1.293 & 1.626 & 97.01 & 98.2 / 95.5 & 10.47 / 8.79 & 9.46 & $+0.001\;[-0.035,+0.036]$ \\
+ & w/o-CurvatureKAN ($\gamma_{\mathrm{kan}}=0$) & 1.837 $\pm$ 0.043 & 1.305 & 1.654 & 96.84 & 98.1 / 95.2 & 10.35 / 8.75 & 9.34 & $-0.021\;[-0.065,+0.022]$ \\
+ & w/o-PhysicsAnchor ($\alpha_{\mathrm{anc}}=0$) & 1.816 $\pm$ 0.031 & 1.309 & 1.591 & 96.94 & 98.4 / 95.2 & 9.98 / 8.79 & 9.23 & $0.000$ ($\alpha_{\mathrm{anc}}=0$ on LFP) \\
+ & 13ch Vanilla Degeneration (All Off) & \underline{1.626 $\pm$ 0.034} & 1.200 & \underline{1.505} & 96.94 & 98.2 / 95.4 & 8.79 / 7.61 & 8.14 & $+0.190\;[+0.099,+0.277]^{\dagger}$ \\
+ & w/o-JACP (Homoscedastic CP) & 1.816 $\pm$ 0.031 & 1.309 & 1.591 & 96.58 & 97.5 / 95.2 & 8.65 / 8.79 & 8.70 & $0.000$ (Interval Only) \\
+\midrule
+\textbf{HUST} & \textbf{Full Spinodal-SOFTS (Ours)} & 2.442 $\pm$ 0.029 & 1.793 & \underline{2.182} & 96.32 & 98.1 / 94.3 & 13.97 / 12.17 & 12.49 & Ref. \\
+ & w/o-SSPC (Raw Time $\mathbf{X}_{\mathrm{time}}$) & 2.530 $\pm$ 0.118 & 1.796 & 2.429 & 97.85 & 98.3 / 98.0 & 15.45 / 15.71 & 14.79 & $-0.088\;[-0.264,+0.084]$ \\
+ & $\mathcal{H}_{\mathrm{inv}}$-Only (w/o $\mathcal{H}_{\mathrm{Gibbs}}$) & 2.647 $\pm$ 0.113 & 1.984 & 2.257 & 94.43 & 97.4 / 92.2 & 14.42 / 12.56 & 13.28 & $-0.205\;[-0.591,+0.201]$ \\
+ & w/o-Curvature ($D^{(1)}=D^{(2)}=0$) & 2.484 $\pm$ 0.069 & 1.852 & 2.298 & 94.89 & 97.2 / 92.7 & 13.53 / 11.17 & 11.82 & $-0.042\;[-0.172,+0.089]$ \\
+ & w/o-$R_{\mathrm{prior}}$ (Step-IR Only) & \underline{2.433 $\pm$ 0.047} & 1.778 & \textbf{2.164} & 96.12 & 98.2 / 93.8 & 14.50 / 12.63 & 12.89 & $+0.008\;[-0.092,+0.104]$ \\
+ & w/o-ObsGate ($\eta_{\mathrm{obs}}=0$) & 2.689 $\pm$ 0.054 & 1.809 & 2.355 & 94.90 & 96.8 / 92.1 & 13.70 / 12.74 & 12.47 & $-0.247\;[-0.533,+0.032]$ \\
+ & w/o-MiningBasis ($\beta_{\mathrm{ch}}=0$) & 2.474 $\pm$ 0.040 & 1.821 & 2.234 & 94.96 & 97.0 / 93.2 & 13.40 / 11.74 & 11.94 & $-0.032\;[-0.093,+0.031]$ \\
+ & w/o-SplineKAN (B-Spline Off) & 2.460 $\pm$ 0.087 & 1.787 & 2.218 & 96.47 & 97.6 / 94.9 & 13.96 / 12.40 & 12.52 & $-0.018\;[-0.091,+0.065]$ \\
+ & w/o-CurvatureKAN ($\gamma_{\mathrm{kan}}=0$) & \textbf{2.433 $\pm$ 0.067} & 1.755 & 2.196 & 95.46 & 97.2 / 93.6 & 13.98 / 12.18 & 12.36 & $+0.009\;[-0.049,+0.072]$ \\
+ & w/o-PhysicsAnchor ($\alpha_{\mathrm{anc}}=0$) & 2.442 $\pm$ 0.029 & 1.793 & 2.182 & 96.32 & 98.1 / 94.3 & 13.97 / 12.17 & 12.49 & $0.000$ ($\alpha_{\mathrm{anc}}=0$ on LFP) \\
+ & 13ch Vanilla Degeneration (All Off) & 2.760 $\pm$ 0.057 & 1.882 & 2.443 & 94.54 & 96.0 / 92.0 & 14.41 / 13.43 & 13.05 & $-0.319\;[-0.621,-0.020]^{*}$ \\
+ & w/o-JACP (Homoscedastic CP) & 2.442 $\pm$ 0.029 & 1.793 & 2.182 & 96.19 & 97.5 / 94.7 & 12.80 / 12.90 & 12.32 & $0.000$ (Interval Only) \\
+\midrule
+\textbf{SNL-LFP} & \textbf{Full Spinodal-SOFTS (Ours)} & 2.496 $\pm$ 0.288 & 1.912 & 2.485 & 91.14 & 92.6 / 89.5 & 12.55 / 11.44 & 11.87 & Ref. \\
+ & w/o-SSPC (Raw Time $\mathbf{X}_{\mathrm{time}}$) & 4.099 $\pm$ 0.068 & 3.339 & 4.228 & 95.83 & 95.5 / 95.3 & 19.26 / 18.09 & 18.63 & $-1.603\;[-2.298,-0.883]^{***}$ \\
+ & $\mathcal{H}_{\mathrm{inv}}$-Only (w/o $\mathcal{H}_{\mathrm{Gibbs}}$) & \underline{2.298 $\pm$ 0.086} & 1.765 & \textbf{2.227} & 93.57 & 94.6 / 92.4 & 12.56 / 11.67 & 12.01 & $+0.198\;[-0.058,+0.481]$ \\
+ & w/o-Curvature ($D^{(1)}=D^{(2)}=0$) & 3.345 $\pm$ 0.184 & 2.606 & 3.409 & 94.35 & 95.2 / 93.2 & 16.13 / 14.34 & 15.05 & $-0.850\;[-1.221,-0.436]^{***}$ \\
+ & w/o-$R_{\mathrm{prior}}$ (Step-IR Only) & 2.580 $\pm$ 0.106 & 2.060 & 2.504 & 89.81 & 91.2 / 88.4 & 13.64 / 12.32 & 12.88 & $-0.084\;[-0.485,+0.303]$ \\
+ & w/o-ObsGate ($\eta_{\mathrm{obs}}=0$) & 2.958 $\pm$ 0.400 & 2.396 & 2.940 & 94.64 & 95.4 / 93.8 & 15.44 / 14.04 & 14.62 & $-0.462\;[-0.798,-0.114]^{**}$ \\
+ & w/o-MiningBasis ($\beta_{\mathrm{ch}}=0$) & \textbf{2.267 $\pm$ 0.148} & 1.794 & \underline{2.247} & 92.23 & 93.2 / 91.2 & 12.01 / 11.04 & 11.43 & $+0.229\;[+0.000,+0.477]^{\dagger}$ \\
+ & w/o-SplineKAN (B-Spline Off) & 2.552 $\pm$ 0.339 & 2.003 & 2.529 & 90.21 & 92.1 / 88.3 & 12.62 / 11.50 & 11.95 & $-0.056\;[-0.170,+0.043]$ \\
+ & w/o-CurvatureKAN ($\gamma_{\mathrm{kan}}=0$) & 2.550 $\pm$ 0.339 & 1.989 & 2.523 & 91.54 & 93.6 / 89.7 & 13.02 / 11.73 & 12.24 & $-0.054\;[-0.177,+0.064]$ \\
+ & w/o-PhysicsAnchor ($\alpha_{\mathrm{anc}}=0$) & 2.496 $\pm$ 0.288 & 1.912 & 2.485 & 91.14 & 92.6 / 89.5 & 12.55 / 11.44 & 11.87 & $0.000$ ($\alpha_{\mathrm{anc}}=0$ on LFP) \\
+ & 13ch Vanilla Degeneration (All Off) & 3.135 $\pm$ 0.245 & 2.469 & 3.113 & 94.09 & 95.2 / 93.5 & 17.31 / 15.47 & 16.25 & $-0.639\;[-0.976,-0.224]^{**}$ \\
+ & w/o-JACP (Homoscedastic CP) & 2.496 $\pm$ 0.288 & 1.912 & 2.485 & 91.34 & 91.7 / 90.7 & 11.96 / 11.76 & 11.80 & $0.000$ (Interval Only) \\
+\midrule
+\textbf{NA-ion} & \textbf{Full Spinodal-SOFTS (Ours)} & 0.692 $\pm$ 0.013 & 0.423 & 0.881 & 94.65 & 89.9 / 96.4 & 2.87 / 2.73 & 2.83 & Ref. \\
+ & w/o-SSPC (Raw Time $\mathbf{X}_{\mathrm{time}}$) & 1.645 $\pm$ 0.055 & 0.938 & 2.177 & 93.45 & 92.5 / 91.6 & 6.89 / 6.80 & 6.88 & $-0.953\;[-1.472,-0.388]^{***}$ \\
+ & $\mathcal{H}_{\mathrm{inv}}$-Only (w/o $\mathcal{H}_{\mathrm{Gibbs}}$) & 1.414 $\pm$ 0.064 & 0.795 & 1.624 & 95.61 & 95.2 / 93.8 & 9.70 / 9.20 & 9.48 & $-0.722\;[-1.284,-0.166]^{**}$ \\
+ & w/o-Curvature ($D^{(1)}=D^{(2)}=0$) & 1.372 $\pm$ 0.042 & 0.728 & 1.861 & 95.03 & 92.2 / 95.9 & 5.42 / 4.54 & 4.95 & $-0.681\;[-1.114,-0.222]^{***}$ \\
+ & w/o-$R_{\mathrm{prior}}$ (Step-IR Only) & \textbf{0.553 $\pm$ 0.014} & 0.348 & \textbf{0.509} & 95.46 & 92.9 / 95.6 & 2.93 / 2.95 & 2.97 & $+0.138\;[-0.004,+0.332]$ \\
+ & w/o-ObsGate ($\eta_{\mathrm{obs}}=0$) & \underline{0.663 $\pm$ 0.030} & 0.403 & \underline{0.849} & 95.00 & 91.1 / 96.0 & 2.69 / 2.56 & 2.65 & $+0.028\;[+0.008,+0.047]^{\dagger}$ \\
+ & w/o-MiningBasis ($\beta_{\mathrm{ch}}=0$) & 0.683 $\pm$ 0.035 & 0.419 & 0.875 & 95.35 & 90.7 / 97.0 & 2.95 / 2.80 & 2.90 & $+0.008\;[-0.006,+0.021]$ \\
+ & w/o-SplineKAN (B-Spline Off) & 0.686 $\pm$ 0.032 & 0.415 & 0.877 & 94.79 & 90.8 / 96.3 & 2.74 / 2.61 & 2.70 & $+0.005\;[-0.014,+0.027]$ \\
+ & w/o-CurvatureKAN ($\gamma_{\mathrm{kan}}=0$) & 1.356 $\pm$ 0.045 & 0.773 & 1.618 & 95.14 & 94.9 / 92.9 & 7.91 / 7.59 & 7.81 & $-0.664\;[-1.235,-0.103]^{**}$ \\
+ & w/o-PhysicsAnchor ($\alpha_{\mathrm{anc}}=0$) & 1.398 $\pm$ 0.075 & 0.784 & 1.671 & 95.09 & 93.7 / 93.5 & 7.67 / 7.24 & 7.51 & $-0.707\;[-1.234,-0.227]^{***}$ \\
+ & 13ch Vanilla Degeneration (All Off) & 1.173 $\pm$ 0.045 & 0.683 & 1.393 & 92.45 & 93.3 / 89.7 & 6.20 / 5.75 & 6.03 & $-0.481\;[-0.819,-0.184]^{***}$ \\
+ & w/o-JACP (Homoscedastic CP) & 0.692 $\pm$ 0.013 & 0.423 & 0.881 & 94.69 & 89.8 / 96.6 & 2.76 / 2.94 & 2.87 & $0.000$ (Interval Only) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

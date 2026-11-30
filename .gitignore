@@ -1,0 +1,35 @@
+# Python & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large raw datasets, extracted caches, checkpoints, and generated figures
+raw_battery_datasets/
+data/
+figures/
+build_inputs/
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.feather
+*.zip
+
+# Temporary logs & scratch
+*.log
+*.tmp
+*.bak
+scratch/

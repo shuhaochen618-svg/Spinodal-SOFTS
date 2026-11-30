@@ -1,0 +1,70 @@
+\begin{table}[!htbp]
+\centering
+\caption{Five-fold nested cell-disjoint SOH estimation benchmarks across all four cohorts ($N = 298$ cells, 5 random seeds $\{42, 2024, 2025, 2026, 777\}$). All 12 models share identical pairwise-disjoint 4-way splits ($\textsf{Inner-Train} / \textsf{Val-Select} / \textsf{Val-Calib} / \textsf{Outer-Test}$), $\textsf{Val-Select}$ causal EMA selection, and $\textsf{Val-Calib}$ $\mathrm{JA\text{-}CP}$ intervals. RMSE, MAE, and $\mathrm{MPIW}_{95}$ are in percentage points (pp) of SOH; SD is the standard deviation across the 5 seed-level pooled OOF RMSEs (Ridge is deterministic, $\mathrm{SD}=0.000$). $\mathrm{PICP}_{95}$ is window-weighted coverage (cell-weighted coverage and interval scores are in Supplementary Table~S6). Best per cohort is \textbf{bold}; second best is \underline{underlined}. Paired $10{,}000$-replicate cell-clustered bootstrap for $\Delta\mathrm{RMSE} = \mathrm{RMSE}_{\mathrm{Ours}} - \mathrm{RMSE}_{\mathrm{Model}}$ (overall cohort): $^{*}p<0.05$, $^{**}p<0.01$, $^{***}p<0.001$ when $\Delta\mathrm{RMSE}<0$.}
+\label{tab:main_benchmarks}
+\scriptsize
+\setlength{\tabcolsep}{3.8pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccccr}
+\toprule
+Cohort & Model & RMSE $\pm$ SD (pp) $\downarrow$ & MAE (pp) $\downarrow$ & $R^2$ $\uparrow$ & $\mathrm{RMSE}_{\mathcal{B}_1}$ (pp) $\downarrow$ & $\mathrm{PICP}_{95}$ (\%) & $\mathrm{PICP}_{95,\mathcal{B}_1}$ (\%) & $\mathrm{MPIW}_{95}$ (pp) $\downarrow$ & $\Delta\mathrm{RMSE}$ [95\% Boot CI] (pp) \\
+\midrule
+\textbf{MATR} (169c) & Ridge + JA-CP & 2.539 $\pm$ 0.000 & 1.845 & 0.8711 & 2.628 & 96.33 & 97.15 & 12.81 & $-0.723\;[-0.928,-0.509]^{***}$ \\
+ & LightGBM + JA-CP & 1.829 $\pm$ 0.003 & 1.351 & 0.9331 & \underline{1.639} & 97.05 & 98.19 & 9.36 & $-0.013\;[-0.153,+0.116]$ \\
+ & 1D-ResCNN + JA-CP & 1.877 $\pm$ 0.043 & 1.375 & 0.9295 & 1.789 & 96.15 & 97.11 & 8.88 & $-0.061\;[-0.189,+0.063]$ \\
+ & BiGRU + JA-CP & \textbf{1.761 $\pm$ 0.023} & \underline{1.286} & \textbf{0.9380} & 1.643 & 96.39 & 97.78 & 8.57 & $+0.055\;[-0.052,+0.165]$ \\
+ & DLinear + JA-CP & 1.948 $\pm$ 0.042 & 1.420 & 0.9241 & 1.818 & 96.25 & 98.18 & 9.74 & $-0.133\;[-0.263,+0.001]$ \\
+ & PatchTST + JA-CP & 1.831 $\pm$ 0.045 & 1.359 & 0.9329 & 1.721 & 96.04 & 97.68 & 8.51 & $-0.015\;[-0.133,+0.096]$ \\
+ & iTransformer + JA-CP & 1.877 $\pm$ 0.036 & 1.360 & 0.9295 & 1.724 & 96.17 & 98.24 & 9.10 & $-0.061\;[-0.169,+0.042]$ \\
+ & TimeMixer + JA-CP & 1.839 $\pm$ 0.021 & 1.337 & 0.9324 & 1.706 & 96.19 & 98.00 & 8.96 & $-0.023\;[-0.151,+0.099]$ \\
+ & Vanilla SOFTS + JA-CP & 1.960 $\pm$ 0.025 & 1.399 & 0.9232 & 1.823 & 96.08 & 97.62 & 9.32 & $-0.144\;[-0.274,-0.017]^{*}$ \\
+ & TimeKAN + JA-CP & 1.828 $\pm$ 0.020 & 1.357 & 0.9332 & 1.699 & 96.60 & 98.24 & 8.80 & $-0.012\;[-0.107,+0.084]$ \\
+ & Spinodal-SOFTS ($\mathcal{H}_{\mathrm{inv}}$) & 1.846 $\pm$ 0.012 & \textbf{1.283} & 0.9319 & 1.647 & 97.17 & 98.89 & 10.40 & $-0.030\;[-0.130,+0.065]$ \\
+ & \textbf{Spinodal-SOFTS (Ours)} & \underline{1.816 $\pm$ 0.031} & 1.309 & \underline{0.9341} & \textbf{1.591} & 96.94 & 98.41 & 9.23 & Ref. \\
+\midrule
+\textbf{HUST} (77c) & Ridge + JA-CP & 4.572 $\pm$ 0.000 & 3.696 & 0.7366 & 4.170 & 97.22 & 98.40 & 21.60 & $-2.130\;[-2.510,-1.766]^{***}$ \\
+ & LightGBM + JA-CP & 2.618 $\pm$ 0.014 & 1.894 & 0.9136 & 2.387 & 96.07 & 97.98 & 16.92 & $-0.176\;[-0.376,+0.015]$ \\
+ & 1D-ResCNN + JA-CP & 2.736 $\pm$ 0.093 & 1.961 & 0.9056 & 2.483 & 96.96 & 98.28 & 14.85 & $-0.294\;[-0.522,-0.078]^{**}$ \\
+ & BiGRU + JA-CP & 2.641 $\pm$ 0.098 & 1.889 & 0.9120 & 2.332 & 96.48 & 97.55 & 13.75 & $-0.200\;[-0.393,-0.014]^{*}$ \\
+ & DLinear + JA-CP & 2.795 $\pm$ 0.050 & 2.018 & 0.9015 & 2.522 & 94.44 & 95.57 & 14.33 & $-0.354\;[-0.633,-0.079]^{*}$ \\
+ & PatchTST + JA-CP & 2.918 $\pm$ 0.128 & 2.041 & 0.8925 & 2.848 & 97.08 & 96.53 & 16.66 & $-0.477\;[-0.792,-0.193]^{***}$ \\
+ & iTransformer + JA-CP & 2.739 $\pm$ 0.059 & 1.942 & 0.9054 & 2.550 & 96.50 & 97.08 & 14.11 & $-0.297\;[-0.484,-0.095]^{**}$ \\
+ & TimeMixer + JA-CP & 2.492 $\pm$ 0.053 & 1.796 & 0.9217 & 2.313 & 95.66 & 95.67 & 13.30 & $-0.050\;[-0.293,+0.191]$ \\
+ & Vanilla SOFTS + JA-CP & 2.522 $\pm$ 0.058 & 1.795 & 0.9198 & 2.422 & 96.92 & 96.52 & 13.90 & $-0.081\;[-0.279,+0.123]$ \\
+ & TimeKAN + JA-CP & \underline{2.473 $\pm$ 0.117} & \textbf{1.775} & \underline{0.9227} & 2.358 & 96.65 & 96.68 & 13.34 & $-0.031\;[-0.243,+0.186]$ \\
+ & Spinodal-SOFTS ($\mathcal{H}_{\mathrm{inv}}$) & 2.647 $\pm$ 0.113 & 1.984 & 0.9116 & \underline{2.257} & 94.43 & 97.43 & 13.28 & $-0.205\;[-0.588,+0.201]$ \\
+ & \textbf{Spinodal-SOFTS (Ours)} & \textbf{2.442 $\pm$ 0.029} & \underline{1.793} & \textbf{0.9249} & \textbf{2.182} & 96.32 & 98.09 & 12.49 & Ref. \\
+\midrule
+\textbf{SNL-LFP} (18c) & Ridge + JA-CP & 2.881 $\pm$ 0.000 & 2.272 & 0.6334 & 2.932 & 96.02 & 96.11 & 14.14 & $-0.385\;[-0.867,+0.133]$ \\
+ & LightGBM + JA-CP & 3.584 $\pm$ 0.034 & 2.702 & 0.4324 & 3.830 & 91.57 & 92.33 & 15.72 & $-1.088\;[-2.016,-0.045]^{*}$ \\
+ & 1D-ResCNN + JA-CP & 4.499 $\pm$ 0.105 & 3.583 & 0.1052 & 4.668 & 92.94 & 93.55 & 18.50 & $-2.003\;[-2.753,-1.191]^{***}$ \\
+ & BiGRU + JA-CP & 4.207 $\pm$ 0.196 & 3.358 & 0.2164 & 4.371 & 96.51 & 96.87 & 20.13 & $-1.711\;[-2.301,-1.068]^{***}$ \\
+ & DLinear + JA-CP & 4.701 $\pm$ 0.256 & 3.700 & 0.0208 & 5.005 & 94.47 & 94.38 & 21.42 & $-2.205\;[-2.928,-1.421]^{***}$ \\
+ & PatchTST + JA-CP & 3.934 $\pm$ 0.164 & 3.057 & 0.3152 & 4.093 & 96.49 & 96.73 & 19.90 & $-1.438\;[-2.200,-0.630]^{***}$ \\
+ & iTransformer + JA-CP & 4.182 $\pm$ 0.117 & 3.326 & 0.2269 & 4.402 & 95.71 & 95.78 & 19.97 & $-1.686\;[-2.329,-0.967]^{***}$ \\
+ & TimeMixer + JA-CP & 5.041 $\pm$ 0.350 & 3.955 & -0.1282 & 5.381 & 94.04 & 94.20 & 23.56 & $-2.545\;[-3.697,-1.421]^{***}$ \\
+ & Vanilla SOFTS + JA-CP & 4.212 $\pm$ 0.152 & 3.382 & 0.2153 & 4.383 & 96.38 & 96.75 & 19.76 & $-1.716\;[-2.391,-0.992]^{***}$ \\
+ & TimeKAN + JA-CP & 3.971 $\pm$ 0.061 & 3.156 & 0.3032 & 4.152 & 95.75 & 95.39 & 19.80 & $-1.475\;[-2.222,-0.675]^{***}$ \\
+ & Spinodal-SOFTS ($\mathcal{H}_{\mathrm{inv}}$) & \textbf{2.298 $\pm$ 0.086} & \textbf{1.765} & \textbf{0.7663} & \textbf{2.227} & 93.57 & 94.61 & 12.01 & $+0.198\;[-0.056,+0.471]$ \\
+ & \textbf{Spinodal-SOFTS (Ours)} & \underline{2.496 $\pm$ 0.288} & \underline{1.912} & \underline{0.7211} & \underline{2.485} & 91.14 & 92.60 & 11.87 & Ref. \\
+\midrule
+\textbf{Na-ion} (34c) & Ridge + JA-CP & \textbf{0.421 $\pm$ 0.000} & \textbf{0.329} & \textbf{0.9904} & \textbf{0.458} & 98.16 & 99.52 & 2.16 & $+0.271\;[-0.001,+0.540]$ \\
+ & LightGBM + JA-CP & 1.721 $\pm$ 0.026 & 1.079 & 0.8383 & 2.035 & 91.79 & 89.68 & 8.25 & $-1.030\;[-1.478,-0.582]^{***}$ \\
+ & 1D-ResCNN + JA-CP & 1.772 $\pm$ 0.089 & 1.129 & 0.8283 & 2.155 & 95.52 & 93.48 & 9.49 & $-1.080\;[-1.563,-0.634]^{***}$ \\
+ & BiGRU + JA-CP & 1.740 $\pm$ 0.028 & 1.060 & 0.8348 & 2.237 & 95.56 & 92.89 & 8.99 & $-1.049\;[-1.541,-0.525]^{***}$ \\
+ & DLinear + JA-CP & 1.372 $\pm$ 0.031 & 0.784 & 0.8973 & 1.788 & 95.33 & 93.12 & 6.07 & $-0.680\;[-1.037,-0.271]^{***}$ \\
+ & PatchTST + JA-CP & 1.910 $\pm$ 0.042 & 1.198 & 0.8010 & 2.421 & 95.06 & 92.04 & 10.04 & $-1.218\;[-1.733,-0.692]^{***}$ \\
+ & iTransformer + JA-CP & 2.002 $\pm$ 0.024 & 1.429 & 0.7812 & 2.314 & 91.45 & 89.88 & 8.68 & $-1.311\;[-1.638,-0.976]^{***}$ \\
+ & TimeMixer + JA-CP & 1.685 $\pm$ 0.075 & 1.056 & 0.8449 & 2.196 & 95.99 & 93.00 & 7.81 & $-0.993\;[-1.454,-0.507]^{***}$ \\
+ & Vanilla SOFTS + JA-CP & 1.629 $\pm$ 0.044 & 0.948 & 0.8551 & 2.123 & 93.77 & 92.52 & 7.53 & $-0.938\;[-1.426,-0.421]^{***}$ \\
+ & TimeKAN + JA-CP & 1.549 $\pm$ 0.083 & 0.983 & 0.8688 & 1.919 & 96.45 & 94.67 & 7.83 & $-0.857\;[-1.280,-0.478]^{***}$ \\
+ & Spinodal-SOFTS ($\mathcal{H}_{\mathrm{inv}}$) & 1.414 $\pm$ 0.064 & 0.795 & 0.8907 & 1.624 & 95.61 & 95.21 & 9.48 & $-0.722\;[-1.288,-0.157]^{**}$ \\
+ & \textbf{Spinodal-SOFTS (Ours)} & \underline{0.692 $\pm$ 0.013} & \underline{0.423} & \underline{0.9739} & \underline{0.881} & 94.65 & 89.86 & 2.83 & Ref. \\
+\midrule
+\multicolumn{10}{l}{\footnotesize \textbf{Pooled 298-Cell Mean Ranks} (omnibus Friedman $\chi^2_F = 158.03$, $p = 3.39 \times 10^{-28}$, $\mathrm{CD}_{0.05} = 0.965$): \textbf{Ours} $5.510$, BiGRU $5.832$, $\mathcal{H}_{\mathrm{inv}}$ $5.869$, TimeMixer $6.161$, LightGBM $6.221$, Vanilla SOFTS $6.530$.} \\
+\multicolumn{10}{l}{\footnotesize \textbf{Low-Slope $\mathcal{B}_1$ Mean Ranks} ($N = 262$ cells; $\chi^2_F = 186.40$, $p = 4.89 \times 10^{-34}$, $\mathrm{CD}_{0.05} = 1.030$): \textbf{Ours} $5.099$, $\mathcal{H}_{\mathrm{inv}}$ $5.668$, LightGBM $5.683$, BiGRU $6.164$, Vanilla SOFTS $6.489$ (LFP-only $229$c: Ours $5.524$, LGBM $5.572$, $\mathcal{H}_{\mathrm{inv}}$ $5.742$).} \\
+\multicolumn{10}{l}{\footnotesize \textbf{4-Cohort Macro-Avg.\ Ranks} (equal weight per cohort): \textbf{Ours} $4.219$, $\mathcal{H}_{\mathrm{inv}}$ $5.332$, LightGBM $5.928$, TimeKAN $6.401$, Ridge $6.513$, BiGRU $6.676$. Pairwise differences vs.\ nearest competitors within $\mathrm{CD}_{0.05}$ are not Nemenyi-significant.} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

@@ -1,0 +1,11 @@
+source,session_or_subset,current_A_or_rate,temp_C,metric_primary_name,metric_primary_val,metric_secondary_name,metric_secondary_val,aux_stat_1,aux_stat_2
+MATR_169Cells_OOF_StepJump_IR,"Outer-Test Step-Jump Windows (n=4645, 86 cells)",3.6C-8C Two-Step Jump,30.0,Spearman_rho (Per-Cell Median),0.7748,MAE_R_mOhm (Trim98_Pearson_r),3.8423,0.8761,0.25
+MATR_169Cells_OOF_Full_R_eff,"All Outer-Test Hardware-IR Pairs (n=11160, 169 cells)",Full Fast-Charge (incl. 6515 CC Windows),30.0,Spearman_rho (Pearson_r),0.3902,MAE_R_mOhm (CC_Only_MAE_mOhm),3.6153,0.3307,3.6271
+MATR_169Cells_OOF_Qdlin_StepJump,"Two-Step Fast-Charge Jump Windows (n=9292, 131 cells)",3.6C-8C vs 1000-pt Qdlin Ref,30.0,D1_CosSim_SSPC_vs_Qdlin (Raw_CosSim),0.7354,Shape_MAE_Depol_mV (Raw_Shape_MAE_mV),33.273,0.3863,41.246
+MATR_169Cells_OOF_Qdlin_AllValid,"All Valid 1000-pt Qdlin Windows (n=15807, 169 cells)",Full Fast-Charge vs Qdlin Ref,30.0,D1_CosSim_SSPC_vs_Qdlin (Raw_CosSim),0.819,OOF_Mined_Spinodal_Basis_R2 (D1_MAE_Jump),0.9465,0.6245,0.4727
+TUM_EV_Tesla_Model3_106s_LFP,Tesla_AC_10A_C8_w_cv (106s cells),18.68 A,28.2,Raw_to_Depol_OCV_Bias_mV,15.028,D1_CosSim_vs_C57Ref (RawTime_CosSim),0.6728,17.403,0.9661
+TUM_EV_Tesla_Model3_106s_LFP,Tesla_AC_16A_C5_w_cv (106s cells),29.79 A,35.8,Raw_to_Depol_OCV_Bias_mV,17.84,D1_CosSim_vs_C57Ref (RawTime_CosSim),0.6947,21.689,0.9752
+TUM_EV_Tesla_Model3_106s_LFP,Tesla_AC_5A_C17_w_cv (106s cells),9.18 A,30.2,Raw_to_Depol_OCV_Bias_mV,7.347,D1_CosSim_vs_C57Ref (RawTime_CosSim),0.7715,8.282,0.9837
+TUM_EV_Tesla_Model3_106s_LFP,Tesla_AC_8A_C10_w_cv (106s cells),15.09 A,30.2,Raw_to_Depol_OCV_Bias_mV,12.366,D1_CosSim_vs_C57Ref (RawTime_CosSim),0.6954,14.176,0.9786
+TUM_EV_Tesla_Model3_106s_LFP,Tesla_JB_6A_CEE16_C13_outside_w_cv (106s cells),11.18 A,12.0,Raw_to_Depol_OCV_Bias_mV,25.351,D1_CosSim_vs_C57Ref (RawTime_CosSim),0.5488,26.785,0.9472
+TUM_EV_Tesla_Model3_106s_LFP,Tesla_JB_6A_CEE7_C57_2022_w_cv (106s cells),2.79 A,26.0,Raw_to_Depol_OCV_Bias_mV,0.0,D1_CosSim_vs_C57Ref (RawTime_CosSim),1.0,0.0,0.9933

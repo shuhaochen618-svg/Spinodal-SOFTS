@@ -1,0 +1,30 @@
+\begin{table}[!htbp]
+\centering
+\caption{Physical reference verification across two held-out $\mathrm{MATR}$ measurement modalities (excluded from training; $10{,}000$-replicate cell-clustered bootstrap $95\%$ CIs) and one independent vehicle-level charging dataset ($\textsf{08\_TUM\_EV\_DVA}$, $1$ Tesla Model~3 $106\mathrm{s}$ CATL $\mathrm{LiFePO}_4$ pack, $6$ sessions = $5$ active + $1$ $\mathrm{C/57}$ reference; no pack capacity labels)~\cite{bilfinger2026tum,bilfinger2026mediatum}. For the vehicle pack, charge and current are scaled by $Q_{\mathrm{nom,pack}}/1.1 = 161/1.1$ to evaluate $[62.0, 113.23]\,\mathrm{Ah}$ ($\Delta Q = 51.23\,\mathrm{Ah}$) with $25$ frozen $\mathrm{MATR}$ checkpoints.}
+\label{tab:external_physics}
+\scriptsize
+\setlength{\tabcolsep}{3.8pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccr}
+\toprule
+Reference Level & Subset / Vehicle Session & Rate / Temp. & Primary Metric & Secondary Metric & Auxiliary Check \\
+\midrule
+\multicolumn{6}{l}{\textit{Part A: Held-out physical reference modalities from the $\mathrm{MATR}$ cohort (withheld from model training)}} \\
+MATR Pulse DCIR & Step-Jump Pairs ($n=4{,}645$, 86c) & 3.6--8C / $30\,^{\circ}\mathrm{C}$ & $\hat{R}_{\mathrm{step}}$ $\rho = \textbf{0.7748}$ $[0.678,0.850]$ & $\mathrm{MAE}_R = 3.842\,\mathrm{m\Omega}$ & Per-cell med.\ $\rho = \textbf{0.8761}$ ($75$c$^{\mathrm{a}}$) \\
+ & All IR Pairs ($n=11{,}160$, 169c) & Incl.\ $6{,}515$ CC / $30\,^{\circ}\mathrm{C}$ & $\hat{R}_{\mathrm{eff}}$ $\rho = 0.3902$ $[0.254,0.516]$ & All $\mathrm{MAE}_R = 3.615\,\mathrm{m\Omega}$ & CC-only: $\rho = 0.026$, $\mathrm{MAE} = 3.627\,\mathrm{m\Omega}$ \\
+MATR $1{,}000$-pt $\mathrm{Qdlin}$ & Two-Step Jumps ($n=9{,}292$, 131c) & 3.6--8C vs.\ $\mathrm{Qdlin}$ & $D^{(1)}$ $\cos\theta$: $0.3863\to\textbf{0.7354}^{***}$ & Shape MAE: $41.25\to\textbf{33.27}\,\mathrm{mV}$ & $\Delta\cos\theta$ 95\% CI: $[+0.315,+0.383]$ \\
+ & All Valid ($n=15{,}807^{\mathrm{b}}$, 169c) & Full Chg.\ vs.\ $\mathrm{Qdlin}$ & $D^{(1)}$ $\cos\theta$: $0.6245\to\textbf{0.8190}^{***}$ & OOF $\mathbf{\Psi}_{\mathrm{CH}}$ $R^2 = \textbf{94.65\%}$ & Jump $D^{(1)}$ MAE: $0.473\,\mathrm{V/Ah}$ \\
+\midrule
+\multicolumn{6}{l}{\textit{Part B: Independent vehicle-level charging dataset ($1$ Tesla Model~3 $106\mathrm{s}$ LFP pack, $6$ sessions = $636$ cell-session windows; morphology/potential transfer only)}} \\
+TUM Tesla $106\mathrm{s}$ & AC 5A (C/17) & 9.18\,A / $30.2\,^{\circ}\mathrm{C}$ & Bias: $8.28\to\textbf{7.35}\,\mathrm{mV}$ & $D^{(1)}$ $\cos\theta = 0.7715$ & Frozen MATR $\mathbf{\Psi}_{\mathrm{CH}}$ $R^2 = 98.37\%$ \\
+ & AC 8A (C/10) & 15.09\,A / $30.2\,^{\circ}\mathrm{C}$ & Bias: $14.18\to\textbf{12.37}\,\mathrm{mV}$ & $D^{(1)}$ $\cos\theta = 0.6954$ & Frozen MATR $\mathbf{\Psi}_{\mathrm{CH}}$ $R^2 = 97.86\%$ \\
+ & AC 10A (C/8) & 18.68\,A / $28.2\,^{\circ}\mathrm{C}$ & Bias: $17.40\to\textbf{15.03}\,\mathrm{mV}$ & $D^{(1)}$ $\cos\theta = 0.6728$ & Frozen MATR $\mathbf{\Psi}_{\mathrm{CH}}$ $R^2 = 96.61\%$ \\
+ & AC 16A (C/5) & 29.79\,A / $35.8\,^{\circ}\mathrm{C}$ & Bias: $21.69\to\textbf{17.84}\,\mathrm{mV}$ & $D^{(1)}$ $\cos\theta = 0.6947$ & Frozen MATR $\mathbf{\Psi}_{\mathrm{CH}}$ $R^2 = 97.52\%$ \\
+ & JB 6A CEE16 (C/13, Cold) & 11.18\,A / $12.0\,^{\circ}\mathrm{C}$ & Bias: $26.79\to\textbf{25.35}\,\mathrm{mV}$ & $D^{(1)}$ $\cos\theta = 0.5488$ & Frozen MATR $\mathbf{\Psi}_{\mathrm{CH}}$ $R^2 = 94.72\%$ \\
+ & JB 6A CEE7 (C/57 Ref.) & 2.79\,A / $26.0\,^{\circ}\mathrm{C}$ & Reference ($0.0\,\mathrm{mV}$) & Self-ref.\ ($\cos\theta = 1.0000$) & Frozen MATR $\mathbf{\Psi}_{\mathrm{CH}}$ $R^2 = 99.33\%$ \\
+\midrule
+\multicolumn{6}{l}{\footnotesize \textbf{Vehicle Pack Summary}: Overpotential bias reduced on 5/5 active sessions ($17.67\to 15.59\,\mathrm{mV}$); $D^{(1)}$ $\cos\theta$ vs.\ C/57 rises $0.4668$ (unsmoothed raw time diff.) $\to 0.6767$; frozen MATR $\mathbf{\Psi}_{\mathrm{CH}}$ $R^2 = \textbf{97.02\%}$ across 5 active sessions and $\textbf{97.40\%}$ across all 6 sessions (incl.\ C/57 ref.). $^{\mathrm{a}}$Subset of 75 cells with $>1\,\mathrm{m\Omega}$ DCIR growth. $^{\mathrm{b}}$3 deeply degraded batch-4 windows ($\mathrm{SOH}<63\%$) failed $\mathrm{Qdlin}$ span validity (Supplementary Table~S1).} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

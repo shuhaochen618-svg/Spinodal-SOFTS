@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository."
+type: software
+title: "Spinodal-SOFTS"
+authors:
+  - name: "Spinodal-SOFTS Contributors"
+license: MIT
+keywords:
+  - lithium iron phosphate battery
+  - state of health estimation
+  - voltage offset robustness
+  - differential voltage analysis
+  - series-core fusion
+  - conformal prediction
